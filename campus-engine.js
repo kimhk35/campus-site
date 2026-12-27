@@ -35,15 +35,14 @@ Object.assign(HALLS,{
 });
 
 HALLS.design.links.push(
- {t:'McKay Pedagogy',d:'교육학에 기반한 수업 설계와 활동 자료 제작',u:'https://pedagogy.mathmckay.kr'},
  {t:'McKAY 채점실',d:'PDF 수행평가와 루브릭을 연결하는 평가 공간',u:'https://pdfgrader.mathmckay.kr'});
 HALLS.reflect.links[0].u='https://ideas.mathmckay.kr';
 Object.assign(HALLS,{
- garden:{n:'05',tag:'GARDEN OF KNOWLEDGE',ko:'학문의 정원',en:'Knowledge Garden',sub:'열두 세계의 광장',lead:'열두 공간이 황금 궤도 조형물을 중심으로 연결됩니다. 회랑과 반영 연못을 지나 나만의 탐구를 시작하세요.',links:[{t:'McKay Universe',d:'탐구와 설계 및 연구와 일상을 연결하는 전체 지도',u:'https://mathmckay.kr/#/universe'},{t:'McKay Campus',d:'캠퍼스 소개와 세 공간의 이야기',u:'https://campus.mathmckay.kr'}]},
- research:{n:'06',tag:'RESEARCH INSTITUTE',ko:'공동연구소',en:'Research Institute',sub:'연구실과 유리 연결 복도',lead:'연구소에서 서재까지 유리 복도가 이어집니다. 교실의 질문을 함께 검토하고 연구 설계와 교육 AI 실험으로 확장합니다.',links:[{t:'연구방법 길잡이',d:'연구 질문부터 설계와 분석까지',u:'https://method.mathmckay.kr'},{t:'교사 공동연구 sLLM',d:'교실 실행연구와 소형 언어 모델 공동연구',u:'https://sllm.mathmckay.kr'},{t:'McKay Ideas',d:'주장과 근거를 연결하는 생각의 지도',u:'https://ideas.mathmckay.kr'}]},
+ garden:{n:'05',tag:'GARDEN OF KNOWLEDGE',ko:'학문의 정원',en:'Knowledge Garden',sub:'아홉 세계의 광장',lead:'아홉 공간이 황금 궤도 조형물을 중심으로 연결됩니다. 회랑과 반영 연못을 지나 나만의 탐구를 시작하세요.',links:[{t:'McKay Universe',d:'탐구와 설계 및 연구와 일상을 연결하는 전체 지도',u:'https://mathmckay.kr/#/universe'},{t:'McKay Campus',d:'캠퍼스 소개와 세 공간의 이야기',u:'https://campus.mathmckay.kr'}]},
+ research:{n:'06',tag:'RESEARCH INSTITUTE',ko:'공동연구소',en:'Research Institute',sub:'연구실과 유리 연결 복도',lead:'연구소에서 서재까지 유리 복도가 이어집니다. 교실의 질문을 함께 검토하고 연구 설계와 교육 AI 실험으로 확장합니다.',links:[{t:'연구방법 길잡이',d:'연구 질문부터 설계와 분석까지',u:'https://method.mathmckay.kr'},{t:'McKay Ideas',d:'주장과 근거를 연결하는 생각의 지도',u:'https://ideas.mathmckay.kr'}]},
  study:{n:'07',tag:'THE RESEARCH STUDY',ko:'수학교육 연구 서재',en:'Research Study',sub:'직접 둘러보는 3D 실내',lead:'나무 책장과 연구 책상 및 연구 설계 보드가 있는 공간입니다. 창 너머 정원의 빛 아래 하나의 질문에 머무릅니다.',links:[{t:'MATHESIS',d:'수학자와 개념의 역사를 탐험합니다',u:'https://mathesis.mathmckay.kr'},{t:'McKay Nexus',d:'연구와 수업 및 기록이 모이는 중심',u:'https://mathmckay.kr'}]},
  botanica:{n:'08',tag:'BOTANICA CONSERVATORY',ko:'BOTANICA 온실',en:'Botanica',sub:'식물과 빛의 정원',lead:'유리 지붕 아래 식물이 자라고 빛이 머무릅니다. 관찰과 돌봄이 배움으로 이어지는 온실입니다.',links:[{t:'BOTANICA',d:'식물을 키우고 교배하며 나만의 식물 왕국을 만듭니다',u:'https://botanica.mathmckay.kr'}]},
- commons:{n:'09',tag:'LIFE AND WORK COMMONS',ko:'일상과 업무 라운지',en:'Life Commons',sub:'일상을 정돈하는 공간',lead:'테라스에서 잠시 쉬면서 학교 업무와 일상의 재정을 살펴봅니다. 연구를 지탱하는 생활의 리듬을 정돈합니다.',links:[{t:'Deskmate',d:'시간표와 학사일정 및 학교 업무를 돕습니다',u:'https://deskmate.mathmckay.kr'},{t:'McKay Finance',d:'수입과 지출을 살피는 개인 재정 공간',u:'https://finance.mathmckay.kr'}]}
+ commons:{n:'09',tag:'LIFE AND WORK COMMONS',ko:'일상과 업무 라운지',en:'Life Commons',sub:'일상을 정돈하는 공간',lead:'테라스에서 잠시 쉬면서 학교 업무와 일상의 재정을 살펴봅니다. 연구를 지탱하는 생활의 리듬을 정돈합니다.',links:[{t:'McKay Finance',d:'수입과 지출을 살피는 개인 재정 공간',u:'https://finance.mathmckay.kr'}]}
 });
 for(const p of window.McKayDistrictData.places)HALLS[p.id]={...p};
 const ORDER=['mathesis','student','library','residence','wellbeing','explore','design','learn','reflect','main','garden','research','study','botanica','commons'];

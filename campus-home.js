@@ -12,7 +12,7 @@ function openArt(id,opener){const s=scenes[id];if(!s)return;artOpener=opener;$('
 $('#closeArt').onclick=()=>artDialog.close();
 artDialog.addEventListener('close',()=>artOpener?.focus());
 artDialog.addEventListener('click',e=>{if(e.target!==artDialog)return;const r=artDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)artDialog.close();});
-const stops={research:['튜링 홀','교실의 관찰을 함께 검토하며 연구 질문을 세웁니다.'],study:['연구 서재','책과 기록 사이에서 질문의 근거를 깊게 살펴봅니다.'],reflect:['파스칼 홀','주장과 근거를 나란히 놓고 다음 질문을 만납니다.'],explore:['오일러 홀','직접 움직여 보고 관계를 발견하며 수업의 질문을 찾습니다.'],design:['뇌터 홀','아이디어를 수업 자료와 활동 및 평가로 구체화합니다.'],learn:['가우스 홀','한 사람 한 사람의 배움을 이해하며 수업을 돌아봅니다.'],garden:['학문의 정원','열두 세계가 연결되는 광장에서 새로운 방향을 골라 봅니다.'],botanica:['보타니카 온실','식물과 빛 사이에서 천천히 관찰하고 발견합니다.'],commons:['시더 홀','생활의 리듬을 돌보며 다음 탐구를 준비합니다.']};
+const stops={research:['튜링 홀','교실의 관찰을 함께 검토하며 연구 질문을 세웁니다.'],study:['연구 서재','책과 기록 사이에서 질문의 근거를 깊게 살펴봅니다.'],reflect:['파스칼 홀','주장과 근거를 나란히 놓고 다음 질문을 만납니다.'],explore:['오일러 홀','직접 움직여 보고 관계를 발견하며 수업의 질문을 찾습니다.'],design:['뇌터 홀','아이디어를 수업 자료와 활동 및 평가로 구체화합니다.'],learn:['가우스 홀','한 사람 한 사람의 배움을 이해하며 수업을 돌아봅니다.'],garden:['학문의 정원','아홉 세계가 연결되는 광장에서 새로운 방향을 골라 봅니다.'],botanica:['보타니카 온실','식물과 빛 사이에서 천천히 관찰하고 발견합니다.'],commons:['시더 홀','생활의 리듬을 돌보며 다음 탐구를 준비합니다.']};
 const routes={
  research:{name:'연구자의 길',eyebrow:'QUESTION / EVIDENCE / REFLECTION',title:'질문에서 근거로.\n다시 새로운 질문으로.',description:'함께 질문을 세우고 혼자 깊이 생각한 뒤 새로운 관점을 만나는 코스입니다.',image:'research-house',stops:['research','study','reflect']},
  teaching:{name:'수업을 만드는 길',eyebrow:'EXPLORE / DESIGN / LEARN',title:'발견을 수업으로.\n배움의 경험을 다시 발견으로.',description:'직접 실험하며 발견한 관계를 수업과 자료로 만들고 학습자의 경험을 살펴보는 코스입니다.',image:'campus',stops:['explore','design','learn']},
