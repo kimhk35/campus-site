@@ -1,0 +1,8 @@
+(function(){
+'use strict';const D=window.McKayDiscovery,J=window.McKayJourney,params=new URLSearchParams(location.search),requested=params.get('quest');const id=Object.hasOwn(D.byId,requested)?requested:D.active();
+const shortcut=document.createElement('a');shortcut.href='/discovery.html';shortcut.className='quick-atlas';shortcut.textContent='발견의 아틀리에 ↗';document.querySelector('#newSpaces')?.append(shortcut);
+if(window.McKayTrail?.decode(params)?.stops.length>=2)return;
+if(!id)return;const m=D.byId[id];
+function paint(){const p=D.progress(id);for(const ticket of document.querySelectorAll('.journey-ticket')){let box=ticket.querySelector('.discovery-ticket');if(!box){box=document.createElement('div');box.className='discovery-ticket';ticket.append(box);}box.replaceChildren();const label=document.createElement('small'),title=document.createElement('b'),status=document.createElement('p'),next=document.createElement('a');label.textContent='MY DISCOVERY MISSION';title.textContent=m.name;status.textContent=p.complete?'배지 완성 ✓':p.total+' / 4 기록 완료';if(p.next===J.current){next.href='#';next.textContent='이 공간의 방문 도장 찍기 ↑';next.onclick=e=>{e.preventDefault();ticket.querySelector('[data-journey-stamp]')?.focus();};}else if(p.next){next.href=D.link(id,p.next);next.textContent='다음 발견 → '+J.byId[p.next].name;}else{next.href='/discovery.html?mission='+id+'#missionNoteForm';next.textContent=p.complete?'완성한 배지와 질문 보기 ↗':'질문을 남기고 배지 완성하기 ↗';}const all=document.createElement('a');all.href='/discovery.html?mission='+id;all.textContent='미션 전체 보기 ↗';box.append(label,title,status,next,all);}}
+addEventListener('campus-arrive',paint);addEventListener('campus-passport-change',paint);paint();
+})();

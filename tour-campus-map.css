@@ -1,0 +1,10 @@
+#campusMapDialog{box-sizing:border-box;width:min(1100px,95vw);max-width:none;max-height:94dvh;border:1px solid #c8cfbe;border-radius:16px;padding:0;background:#f7f8f2;color:#193d34;overflow:hidden}
+#campusMapDialog::backdrop{background:rgb(6 20 20 / .72)}
+#campusMapDialog header{display:flex;align-items:center;justify-content:space-between;padding:8px 16px;background:#193d34;color:#fff7e4}
+#campusMapDialog h2{margin:0;font:700 1.2rem/1.4 system-ui,sans-serif}
+#campusMapDialog button{min-height:44px;padding:0 14px;color:#fff7e4;font-size:1rem}
+#campusMapDialog iframe{display:block;width:100%;height:min(74dvh,730px);border:0}
+#openCampusMap:focus-visible,#drawerMap:focus-visible,#campusMapDialog button:focus-visible{outline:3px solid #e8c983;outline-offset:1px}
+#drawerMap{display:inline-flex;align-items:center;min-height:44px;color:var(--gold-hi);text-decoration:underline}
+.pin.is-destination i{background:#f8df9b;color:#202a26;border-color:#ffedc0}
+@media(max-width:720px){#campusMapDialog{width:98vw;max-height:95dvh}#campusMapDialog iframe{height:80dvh}#nav #openCampusMap{font-size:12px;padding-inline:3px}#nav button,#nav .nav-goods{padding-inline:3px;min-width:0}}

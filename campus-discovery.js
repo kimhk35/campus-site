@@ -1,0 +1,33 @@
+import {PRODUCTS} from './goods-data.js';
+const D=window.McKayDiscovery,J=window.McKayJourney,$=s=>document.querySelector(s);
+const params=new URLSearchParams(location.search),requested=params.get('mission');
+let selected=Object.hasOwn(D.byId,requested)?requested:(D.active()||'inquiry'),noteId=null;const drafts=new Map();
+for(const m of D.missions){
+ const b=document.createElement('button');b.type='button';b.dataset.mission=m.id;b.setAttribute('aria-controls','missionTitle');b.innerHTML='<span>'+m.number+'</span><div><b>'+m.name+'</b><small></small></div>';$('#missionPicker').append(b);
+ const badge=document.createElement('button');badge.type='button';badge.className='badge-card';badge.dataset.badge=m.id;badge.style.setProperty('--badge-color',m.color);badge.innerHTML='<span>'+D.badge(m)+'</span><b>'+m.name+'</b><small></small>';$('#badgeCabinet').append(badge);
+}
+function remember(){if(noteId)drafts.set(noteId,$('#missionNote').value);}
+function loadNote(id){remember();noteId=id;$('#missionNotePlace').value=id;$('#missionNote').value=drafts.has(id)?drafts.get(id):(J.read().notes[id]||'');$('#missionNotePrompt').textContent=J.byId[id].question;$('#missionNoteLength').textContent=$('#missionNote').value.length+' / 1500';$('#missionNoteStatus').textContent='기존 패스포트의 질문 노트와 함께 저장됩니다.';}
+function paintProgress(){const data=J.read();let completed=0;
+ for(const m of D.missions){const p=D.progress(m.id,data);completed+=Number(p.complete);const b=$('[data-mission="'+m.id+'"]'),badge=$('[data-badge="'+m.id+'"]');b.querySelector('small').textContent=p.complete?'배지 완성 ✓':p.total+' / 4 기록';badge.classList.toggle('is-complete',p.complete);badge.querySelector('small').textContent=p.complete?'발견의 기록 완성':'기록 '+p.total+' / 4';badge.setAttribute('aria-label',m.name+' '+(p.complete?'배지 완성':p.total+' / 4 기록')+' 미션 보기');}
+ $('#completedCount').textContent=completed;$('#visitedCount').textContent=Object.keys(data.visits).length;$('#notedCount').textContent=Object.values(data.notes).filter(n=>n.trim()).length;
+ $('#discoveryFinishText').textContent=completed===5?'열다섯 공간의 질문을 연결한 McKay의 탐험가입니다.':completed?completed+'개의 배지에 당신의 발견이 담겼습니다. 다음 질문으로 이어 가세요.':'작은 질문 하나가 첫 배지의 시작입니다.';
+ const m=D.byId[selected],p=D.progress(selected,data);$('#missionProgress').textContent=p.complete?'네 가지 기록이 모였습니다. 배지 완성!':p.total+' / 4 기록 완료';$('#missionMeter').value=p.total;
+ document.querySelectorAll('[data-step]').forEach(el=>{const done=!!data.visits[el.dataset.step];el.classList.toggle('is-done',done);el.querySelector('.step-number').textContent=done?'✓':el.dataset.number;el.querySelector('small').textContent=done?'방문 도장 완료':'아직 방문 도장이 없습니다.';});
+ $('#noteStepIcon').textContent=p.noted.length?'✓':'04';$('#noteStepIcon').parentElement.classList.toggle('is-done',p.noted.length>0);
+ $('#missionStart').href=p.next?D.link(selected,p.next):'#missionNoteForm';$('#missionStart').textContent=p.complete?'나의 질문 다시 읽기 ↓':p.next?(p.total?'남은 탐험 이어가기 ↗':'이 미션 시작하기 ↗'):'질문을 남기고 배지 완성하기 ↓';
+ $('#missionStatus').textContent=p.complete?'패스포트의 기록이 배지에 반영됐습니다.':'방문 도장은 각 공간에 들어가 직접 찍어 주세요.';
+}
+function select(id,updateURL=true){if(!Object.hasOwn(D.byId,id))return;remember();selected=id;const m=D.byId[id];document.querySelector('.mission-layout').style.setProperty('--mission-color',m.color);$('#missionTitle').textContent=m.name;$('#missionEnglish').textContent=m.en;$('#missionLine').textContent=m.line;$('#missionDescription').textContent=m.description;$('#missionEdition').textContent='FIELD NOTES / CHAPTER '+m.number;$('#missionImage').src='/assets/campus-20261026/'+m.image+'.webp';$('#missionImage').alt=m.name+' 미션의 분위기를 담은 캠퍼스 아트워크';$('#missionBadge').innerHTML=D.badge(m);$('#missionPhoto').href='/tour.html?view=cinema&shot='+m.shot;
+ document.querySelectorAll('[data-mission]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mission===id)));$('#missionSteps').replaceChildren();$('#missionNotePlace').replaceChildren();
+ m.stops.forEach((place,i)=>{const li=document.createElement('li');li.dataset.step=place;li.dataset.number=String(i+1).padStart(2,'0');li.innerHTML='<span class="step-number"></span><div><h4>'+J.byId[place].name+'</h4><p>'+m.prompts[i]+'</p><small></small></div><a href="'+D.link(id,place)+'" data-quest-visit>공간 입장 ↗</a>';$('#missionSteps').append(li);const o=document.createElement('option');o.value=place;o.textContent=J.byId[place].name;$('#missionNotePlace').append(o);});
+ const saved=J.read();loadNote(m.stops.find(x=>saved.notes[x])||m.stops[0]);$('#missionGoods').replaceChildren();
+ for(const id of m.goods){const p=PRODUCTS.find(x=>x.id===id);if(!p)continue;const a=document.createElement('a');a.href='/goods.html#item-'+p.id;const img=document.createElement('img');img.src='/'+p.image;img.alt=p.name+' 고화질 2D 그림';img.width=1254;img.height=1254;img.loading='lazy';const txt=document.createElement('span'),title=document.createElement('b'),en=document.createElement('small');title.textContent=p.name+' ↗';en.textContent=p.en;txt.append(title,en);a.append(img,txt);$('#missionGoods').append(a);}
+ paintProgress();if(updateURL)history.replaceState(null,'','/discovery.html?mission='+id+location.hash);
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-mission],[data-badge]');if(b){select(b.dataset.mission||b.dataset.badge);if(b.dataset.badge){$('#missions').scrollIntoView({block:'start'});$('[data-mission="'+selected+'"]').focus({preventScroll:true});}}const a=e.target.closest('[data-quest-visit],#missionStart');if(a){if(!D.activate(selected))$('#missionStatus').textContent='브라우저에 미션을 기억할 수 없습니다. 방문 링크로 계속 탐험할 수 있습니다.';if(a.getAttribute('href').startsWith('#')){e.preventDefault();$('#missionNoteForm').scrollIntoView({block:'center'});$('#missionNote').focus({preventScroll:true});}}});
+$('#missionNotePlace').onchange=e=>loadNote(e.target.value);$('#missionNote').oninput=()=>{$('#missionNoteLength').textContent=$('#missionNote').value.length+' / 1500';$('#missionNoteStatus').textContent='아직 저장하지 않은 질문입니다.';};
+$('#missionNoteForm').onsubmit=e=>{e.preventDefault();const before=D.progress(selected).complete,ok=J.note(noteId,$('#missionNote').value);if(ok){drafts.delete(noteId);$('#missionNote').value=J.read().notes[noteId]||'';$('#missionNoteLength').textContent=$('#missionNote').value.length+' / 1500';}$('#missionNoteStatus').textContent=ok?(!before&&D.progress(selected).complete?D.byId[selected].name+' 배지를 완성했습니다. 질문도 패스포트에 저장했습니다.':'질문을 패스포트에 저장했습니다.'):'브라우저에 저장할 수 없습니다. 작성한 문장을 복사해 보관해 주세요.';};
+addEventListener('campus-passport-change',paintProgress);
+addEventListener('beforeunload',e=>{remember();const data=J.read();if([...drafts].some(([id,n])=>n.trim()!==(data.notes[id]||''))){e.preventDefault();e.returnValue='';}});
+select(selected,false);

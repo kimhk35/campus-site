@@ -1,0 +1,380 @@
+/* McKay Campus entrance and visitor controls */
+:root{--cf-sans:'Nexus Sans',system-ui,sans-serif;--cf-metal:#ffe2a9;--cf-edge:1px solid #ffedbf45;--cf-shadow:0 22px 52px -16px #000a,0 4px 14px #0003,inset 0 1px #ffffff12;--cf-panel:linear-gradient(140deg,#183140fa,#0a1928fa)}
+.cf-icon{width:20px;height:20px;flex:none;vertical-align:middle}
+.cf-tour,.cf-tour button,.cf-tour select{font-family:var(--cf-sans);word-break:keep-all}
+.cf-tour{--cf-floor:calc(22px + env(safe-area-inset-bottom,0px));--cf-tray:calc(var(--cf-floor) + 84px)}
+.cf-tour #hud{background:linear-gradient(#061628cf,#06182954,transparent);padding:18px 3vw 38px;gap:14px;justify-content:space-between}
+.cf-tour #nav{background:#0a1e30b3;backdrop-filter:blur(18px);border:var(--cf-edge);padding:5px;border-radius:18px;align-items:center;box-shadow:0 9px 20px #091a3138;gap:3px}
+.cf-tour #nav :is(button,a.nav-goods){border-radius:12px;padding:11px 13px;font:550 15px/1.45 var(--cf-sans);color:#fffbf2;min-height:44px;white-space:nowrap}
+.cf-tour #nav :is(button[aria-pressed=true],a:hover,button:hover){background:#ffdfa522;color:var(--cf-metal)}
+.cf-tour #nav #openCampusMap{color:#ffe2a9}
+.cf-tour #hud>.seg{background:#0a1a29bb;border:var(--cf-edge)}
+.cf-tour #hud>.seg button{font-size:14px;min-height:38px}
+.cf-tour #nogl{inset:0;transform:none;width:100%;height:100%;max-width:none}
+.cf-tour #nogl>img{filter:none;object-position:55% center}
+.cf-tour:not(.cine):not(.photo-mode) #nogl:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#05172ae8,#0a192888 32%,transparent 72%),linear-gradient(0deg,#051121b8,transparent 48%,#10203728)}
+.cf-tour:not(.cine) #nogl.landscape-preview:after,.cf-tour:has(#drawer:not([hidden])) #nogl:after{background:linear-gradient(0deg,#0817298a,transparent 25%,#09192855)}
+.cf-tour #nogl .fallback-welcome{position:absolute;left:6vw;top:49%;transform:translateY(-50%);max-width:820px;width:86vw;z-index:1;text-align:left;word-break:keep-all}
+.cf-tour #nogl .fallback-welcome h1{font-size:clamp(48px,min(5.35vw,8.4svh),95px);line-height:1.18}
+.cf-tour #nogl .fallback-welcome p{font-size:clamp(17px,1.37vw,22px)}
+.cf-tour #nogl .fallback-welcome button{display:inline-flex;align-items:center;vertical-align:middle;justify-content:center;margin:0 8px 0 0}
+.cf-tour #nogl #fallbackGuide{background:none;border-color:transparent;text-shadow:0 1px 4px #000;box-shadow:none;backdrop-filter:none}
+.cf-tour #cf-dock,.cf-tour :is(#newSpaces,#sceneTools,#player){position:fixed;top:auto;bottom:var(--cf-tray);left:50%;right:auto;transform:translateX(-50%);border-radius:22px;border:var(--cf-edge);background:var(--cf-panel);color:#f7f4ea;box-shadow:var(--cf-shadow);z-index:65;box-sizing:border-box;width:max-content;max-width:calc(100% - 30px);max-height:calc(100dvh - var(--cf-tray) - 94px);overflow:auto;overscroll-behavior:contain;margin:0;transition:none;opacity:1;pointer-events:auto}
+.cf-tour #cf-dock{bottom:var(--cf-floor);display:flex;gap:5px;align-items:stretch;max-height:none;padding:7px;overflow:visible;backdrop-filter:blur(22px);background:linear-gradient(170deg,#1d3545ed,#08182af7)}
+.cf-tour #cf-dock button{display:flex;position:static;margin:0;gap:9px;justify-content:center;min-height:50px;align-items:center;padding:10px 21px;color:#fff9ed;background:transparent;border:0;border-radius:15px;box-shadow:none;font:560 16px/1.2 var(--cf-sans);white-space:nowrap;cursor:pointer;transform:none;opacity:1;visibility:visible;pointer-events:auto}
+.cf-tour #cf-dock button span{font:inherit}
+.cf-tour #cf-dock button:is(:hover,[aria-expanded=true]){color:var(--cf-metal);background:#ffe5b31c}
+.cf-tour #cf-dock #cf-showmap{background:linear-gradient(#ffeac2,#ecc782);color:#112431;box-shadow:0 3px 9px #030d1d6b,inset 0 1px #ffffd2,inset 0 -2px #b88e4c7a}
+.cf-tour #cf-dock #cf-dock-menu{display:none}
+.cf-tour:has(.veil:not([hidden]),#drawer:not([hidden]),#filmEnd):is(body) :is(#cf-dock,#player,#sceneTools,#newSpaces),
+.cf-tour:is(.photo-mode,.film-focus) :is(#cf-dock,#player,#sceneTools,#newSpaces),
+.cf-tour:not(.illustrated-tour):has(#intro:not([hidden],.gone)) :is(#cf-dock,#player,#sceneTools,#newSpaces),
+.cf-tour:not([data-tray=newSpaces]) #newSpaces,.cf-tour:not([data-tray=sceneTools]) #sceneTools,.cf-tour:not([data-tray=player]) #player,
+.cf-tour:has(#drawer:not([hidden])) #nogl .fallback-welcome{display:none!important}
+.cf-tour #newSpaces{display:grid;padding:18px;gap:9px;grid-template-columns:repeat(2,minmax(0,1fr));width:540px}
+.cf-tour #newSpaces>span{display:block;grid-column:1/-1;font:630 17px/1.5 var(--cf-sans);color:var(--cf-metal);padding:0 0 6px 3px}
+.cf-tour #newSpaces :is(button,a.quick-atlas){min-width:0;min-height:46px;text-decoration:none;display:flex;align-items:center;justify-content:flex-start;gap:12px;padding:7px;font:540 16px/1.35 var(--cf-sans);text-align:left;background:#ffffff0e;color:#fff9ef;border-radius:12px;border:1px solid #f6e4c41c}
+.cf-tour #newSpaces :is(a,a.quick-atlas){justify-content:center;color:var(--cf-metal);font-size:15px}
+.cf-tour #newSpaces button img{object-fit:cover;border-radius:7px;width:57px;height:43px;box-shadow:0 1px 4px #0004}
+.cf-tour #sceneTools{width:460px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding:18px;font:530 15px/1.45 var(--cf-sans)}
+.cf-tour #sceneTools :is(button,a,select){background:#ffffff0d;border:1px solid #d1e0ea36;border-radius:11px;color:inherit;display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px;line-height:1.4;font-size:15px;text-decoration:none}
+.cf-tour #sceneTools select{width:100%;min-width:0;background:#1c3342}
+.cf-tour #sceneTools :is(.chapter-control,#qualityStatus,#renderMode,.render-help,#surroundingsSelect){grid-column:1/-1}
+.cf-tour #sceneTools .chapter-control{display:flex;gap:12px;align-items:center}
+.cf-tour #sceneTools #renderMode{display:flex;position:static;align-items:center;justify-content:space-between;font:530 15px/1.5 var(--cf-sans);padding:8px 12px;max-width:none;gap:6px}
+.cf-tour #renderMode a{color:var(--cf-metal)}
+.cf-tour #sceneTools :is(.render-help,#qualityStatus){text-align:left;margin:1px 3px;line-height:1.5;font-size:14px;color:#dddace;white-space:normal}
+.cf-tour #sceneTools #qualityStatus:empty{display:none}
+.cf-tour #newSpaces :is(button,a):hover,.cf-tour #sceneTools :is(button,a):hover{background:#fbe4a623;border-color:#fce7b855}
+.cf-tour #player{display:flex;padding:12px 18px;overflow:visible;width:min(670px,92vw);max-height:none;gap:12px}
+.cf-tour #player .pl-t :is(b,small){font-family:var(--cf-sans);font-size:14px}
+.cf-tour #player .pl-b{min-width:30px;min-height:44px}
+.cf-tour #player #plSeek{flex:1;min-width:90px}
+.cf-tour #campusMapDialog{width:min(1440px,97vw);max-height:96dvh;background:#0a1b2b;border:var(--cf-edge);box-shadow:var(--cf-shadow)}
+.cf-tour #campusMapDialog header{background:#122739;padding:6px 18px}
+.cf-tour #campusMapDialog iframe{height:min(85dvh,1000px);width:100%}
+.cf-tour #campusMapDialog h2{font:620 18px var(--cf-sans)}
+.cf-tour #drawer,.cf-tour .veil .sheet{border-radius:22px;box-shadow:var(--cf-shadow);border:var(--cf-edge);background:var(--cf-panel)}
+.cf-tour #drawer{top:100px;bottom:auto;max-height:calc(100dvh - 126px);overflow-y:auto;overscroll-behavior:contain;padding:24px}
+.cf-tour #drawer :is(p,li),.cf-tour #gGrid p{font:440 16px/1.68 var(--cf-sans);color:#e7eced}
+.cf-tour :is(#drawer,#gGrid) :is(h2,h3){font-family:var(--cf-sans);font-weight:640}
+.cf-tour #gGrid .card{border:var(--cf-edge);border-radius:18px;background:linear-gradient(125deg,#ffffff0e,#0a1b3040);box-shadow:0 10px 30px #06122542}
+.cf-tour #gGrid .card .go,.cf-tour #drawer :is(button,a){font-size:15px;min-height:44px}
+.cf-tour :is(#cf-dock,#newSpaces,#sceneTools,#player,#nav,#drawer,#nogl) :focus-visible,.cf-home :focus-visible{outline:3px solid #e0ad55;outline-offset:2px}
+.cf-tour :is(#gate,#enter,#enterMute){font-family:var(--cf-sans)}
+.cf-tour #gate .cf-gate-map{display:inline-flex;align-items:center;gap:8px;margin:12px auto}
+.cf-tour #gate .enter{border-radius:13px;background:linear-gradient(#ffeac2,#ecc782);color:#162739;box-shadow:0 12px 30px #020f2077,inset 0 1px #ffffd2,inset 0 -3px #b88e4c7a}
+.cf-tour.cine #l3{bottom:calc(var(--cf-tray) + 12px)}
+.cf-tour #hint{bottom:calc(var(--cf-tray) + 12px)}
+@media(min-width:1081px) and (max-width:1440px){
+ .cf-tour #hud{gap:6px;padding-inline:15px}
+ .cf-tour #nav :is(button,a.nav-goods){font-size:14px;padding:10px 9px}
+ .cf-tour #nav svg{display:none}
+ .cf-tour #hud>.seg button{font-size:13px;padding:8px}
+}
+@media(max-width:1080px),(max-height:540px){
+ .cf-tour:not([data-tray=nav]) #nav,.cf-tour:has(#drawer:not([hidden])) #nav{display:none!important}
+ .cf-tour #nav{position:fixed;inset:auto auto var(--cf-tray) 50%;transform:translateX(-50%);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));z-index:66;max-height:calc(100dvh - var(--cf-tray) - 22px);width:min(94vw,450px);padding:13px;gap:8px;box-sizing:border-box;overflow:auto;box-shadow:var(--cf-shadow);background:var(--cf-panel);opacity:1;pointer-events:auto}
+ .cf-tour #nav :is(button,a.nav-goods){display:flex;align-items:center;flex-direction:row;justify-content:center;gap:8px;font-size:15px;padding:10px;background:#ffffff0d}
+ .cf-tour #cf-dock #cf-dock-menu{display:flex}
+ .cf-tour #cf-dock button{padding:10px 16px}
+ .cf-tour #drawer{top:auto;bottom:0;left:0;right:0;box-sizing:border-box;width:100%;max-width:none;max-height:72dvh;border-radius:23px 23px 0 0;padding:24px 22px calc(28px + env(safe-area-inset-bottom))}
+ .cf-tour #nogl .fallback-welcome{left:6vw;top:50%;width:88vw;right:auto}
+}
+@media(max-width:700px){
+ .cf-tour{--cf-floor:calc(12px + env(safe-area-inset-bottom,0px));--cf-tray:calc(var(--cf-floor) + 83px)}
+ .cf-tour #hud{padding:14px 16px 27px;gap:6px 10px}
+ .cf-tour #hud>.seg button{padding:5px 8px;font-size:13px}
+ .cf-tour #cf-dock{padding:5px;gap:1px;width:min(96vw,510px);max-width:none;border-radius:20px}
+ .cf-tour #cf-dock button{padding:8px 0;min-width:0;min-height:57px;font-size:13px;flex:1 1 0;gap:6px;flex-direction:column;border-radius:14px}
+ .cf-tour #cf-dock #cf-showmap{flex-grow:1.45}
+ .cf-tour #cf-dock .cf-icon{width:21px;height:21px}
+ .cf-tour #nogl .fallback-welcome{top:auto;bottom:calc(var(--cf-tray) + 6svh);transform:none}
+ .cf-tour #nogl .fallback-welcome h1{font-size:clamp(36px,9vw,54px);margin-bottom:16px}
+ .cf-tour #nogl .fallback-welcome>span{font-size:10px!important;letter-spacing:.14em;margin-bottom:17px}
+ .cf-tour #nogl .fallback-welcome p{font-size:16px;line-height:1.52;margin-bottom:20px}
+ .cf-tour #nogl .fallback-welcome button{font-size:15px;padding:12px;gap:7px;min-height:47px;margin:0 5px 0 0}
+ .cf-tour #nogl #fallbackGuide{display:none}
+ .cf-tour:not(.cine):not(.photo-mode) #nogl:after{background:linear-gradient(0deg,#061728f0,#081d319f 43%,transparent 81%),linear-gradient(90deg,#0715265c,transparent)}
+ .cf-tour #player{flex-wrap:wrap;gap:4px 7px;padding:12px;justify-content:space-between}
+ .cf-tour #player #plSeek{order:5;flex:1 0 100%;height:36px}
+ .cf-tour #player .pl-t{min-width:0;flex:1}
+ .cf-tour #player .pl-t :is(b,small){font-size:12px}
+ .cf-tour #newSpaces{padding:12px;gap:6px}
+ .cf-tour #newSpaces :is(button,a.quick-atlas){font-size:14px;gap:8px;padding:6px}
+ .cf-tour #newSpaces button img{width:38px;height:36px}
+ .cf-tour #campusMapDialog{width:100vw;height:100dvh;max-height:100dvh;border-radius:0;border:none}
+ .cf-tour #campusMapDialog iframe{height:calc(100dvh - 56px)}
+ .cf-tour #sceneTools{padding:13px;gap:7px}
+ .cf-tour #sceneTools select{font-size:16px}
+}
+@media(max-width:359px){
+ .cf-tour #newSpaces button img{width:30px}
+ .cf-tour #cf-dock button{font-size:12px}
+ .cf-tour #nogl .fallback-welcome button{font-size:14px;padding:10px}
+}
+@media(max-height:540px){
+ .cf-tour{--cf-floor:6px;--cf-tray:69px}
+ .cf-tour #cf-dock{gap:3px;width:max-content;max-width:97vw;padding:4px}
+ .cf-tour #cf-dock button{min-height:41px;flex-direction:row;gap:6px;padding:6px 12px;font-size:14px}
+ .cf-tour #nogl .fallback-welcome{top:50%;bottom:auto;transform:translateY(-50%)}
+ .cf-tour #nogl .fallback-welcome h1{font-size:clamp(24px,8svh,40px);margin-bottom:14px}
+ .cf-tour #nogl .fallback-welcome :is(p,span){display:none!important}
+ .cf-tour :is(#sceneTools,#newSpaces){max-height:calc(100dvh - 86px)}
+ .cf-tour #nogl .fallback-welcome button{min-height:42px;padding:9px 13px;font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){
+}
+/* Consistent entry state before deferred modules resolve */
+body:not(.cf-tour):has(#hud) :is(#sceneTools,#newSpaces,#player,#renderMode){visibility:hidden}
+body.cf-tour #sceneTools{display:grid;align-items:center;justify-content:stretch;grid-auto-flow:row}
+body.cf-tour #sceneTools .chapter-control select{max-width:none;flex:1}
+body.cf-tour #sceneTools :is(#filmPause,#filmTitles,#filmFocus):not([hidden]){min-height:44px}
+body.cf-tour:not(.cine) #sceneTools #filmPause{display:none}
+body.cf-tour #sceneTools #cf-views{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+body.cf-tour #sceneTools #cf-views button{display:flex;flex-direction:column;gap:8px;min-height:75px;color:var(--cf-metal);font-size:14px}
+body.cf-tour #sceneTools button[aria-pressed=true]{background:#ffe2a922;border-color:#ffdfa299}
+body.cf-tour #newSpaces .quick-atlas:last-child{grid-column:1/-1}
+body.cf-tour:not(.cine):not(:has(#drawer:not([hidden]))):not(.photo-mode) #nogl:not(.landscape-preview) ~ #cf-dock #cf-showmap{display:none}
+body.cf-tour #newSpaces .quick-atlas{margin:0}
+body.cf-tour #newSpaces .quick-atlas:last-child{order:3}
+body.cf-tour .cf-gate-map span{font-family:var(--cf-sans)}
+body.cf-tour #nogl #fallbackGuide.cf-guide{border-width:0;background:#101e31a3;box-shadow:inset 0 0 0 1px #ffefc771}
+body.cf-tour #cf-dock{isolation:isolate}
+body.cf-tour.cine:not(.film-focus) #sceneTools{left:50%;right:auto;bottom:var(--cf-tray);max-width:calc(100vw - 28px);opacity:1;background:var(--cf-panel)}
+body.cf-tour.cine:not(.film-focus) #newSpaces{opacity:1;pointer-events:auto}
+body.cf-tour.cine #player{bottom:var(--cf-tray);opacity:1}
+body.cf-tour #nav{min-height:0;height:auto;box-sizing:border-box}
+body.cf-tour #sceneTools :is(#filmPause,#filmTitles,#filmFocus,#cinemaOpen)[hidden]{display:none!important}
+body.cf-tour #sceneTools #leaveStudy[hidden]{display:none!important}
+@media(max-width:700px){
+ body.cf-tour #cf-dock button{font-size:14px}
+ body.cf-tour #cf-dock #cf-showmap{font-size:13px}
+ body.cf-tour:has(#drawer:not([hidden])) #nogl>img{height:35dvh;object-position:50% 46%}
+ .cf-tour #sceneTools .chapter-control{font-size:15px}
+}
+@media(max-height:540px){
+}
+/* Studio renders share their geometry with the rotatable map. */
+.cf-tour #drawer .cf-model{margin:18px 0 14px}
+.cf-tour #drawer .cf-model img{height:clamp(148px,19vh,218px)}
+.cf-tour #gGrid .card .cf-model{margin:0 0 20px}
+.cf-tour #gGrid .card .go{padding:10px 16px;color:var(--cf-metal);background:#fff3d510;border:var(--cf-edge);border-radius:10px}
+.cf-tour #gGrid .card>h3{line-height:1.35}
+.cf-tour #drawer #dClose{background:#102331cc;display:grid;place-items:center;border:var(--cf-edge);border-radius:50%;min-width:44px;z-index:3;font-size:22px}
+.cf-tour #drawer #dTitle{padding-right:32px;text-wrap:pretty}
+.cf-tour #newSpaces button[data-visit] img{object-fit:contain;background:radial-gradient(#526272,#102333);padding:2px}
+body.cf-tour #sceneTools #surroundingsSelect{max-width:none}
+body.cf-tour #sceneTools :is(button,a,select){box-sizing:border-box;min-height:46px}
+body.cf-tour #sceneTools a{padding-block:8px}
+body.cf-tour #sceneTools #cinemaOpen{grid-column:1/-1}
+body.cf-tour:not([data-tray=""]) #nogl .fallback-welcome{visibility:hidden}
+@media(max-width:700px){
+ .cf-tour #gGrid .card .cf-model img{height:166px}
+ .cf-tour #drawer #dTitle{font-size:24px}
+}
+body.cf-tour:not(.cine) #cf-dock :is(#cf-pause,#cf-free),
+body.cf-tour.cine #cf-dock :is(#cf-showmap,#cf-dock-menu,.campus-find-launch,[aria-controls="newSpaces"]),
+body.cf-tour.cine #skipTour,
+body.cf-tour.cine.illustrated-tour #skipTour{display:none!important}
+body.cf-tour.cine #cf-dock #cf-free{background:#f8dca1;color:#112638}
+body.cf-tour.cine #sceneTools button,body.cf-tour #sceneTools select{font-size:15px}
+body.cf-tour.cine #sceneTools .chapter-control select{font-size:16px}
+body.cf-tour.cine #sceneTools{padding:14px;gap:7px}
+body.cf-tour #sceneTools #filmPause{display:none}
+body.cf-tour.cine #filmChapter{transition:opacity .2s}
+body.cf-tour.cine.hudpeek #filmChapter{opacity:0}
+body.cf-tour.cine #l3{pointer-events:none}
+body.cf-tour.cine:not([data-tray=""]) #l3{opacity:0}
+body.cf-tour #sceneTools select#surroundingsSelect{width:100%}
+body.cf-tour .veil #gGrid .cf-model{width:100%;display:block}
+@media(max-width:359px){
+ body.cf-tour #cf-dock button{font-size:12px}
+}
+@media(max-width:700px) and (max-height:655px){
+}
+/* Full-screen architecture tour */
+.cf-tour{--sun:#f9d699;--frame:clamp(20px,4vw,82px);--sky:#0e1d30;--cf-sans:'Nexus Sans',system-ui,sans-serif}
+.cf-tour #hud{position:fixed;display:flex;justify-content:flex-start;align-items:center;flex-wrap:nowrap;padding:calc(env(safe-area-inset-top,0px) + 20px) var(--frame) 16px;pointer-events:none;gap:15px;background:linear-gradient(#09152c77,transparent);height:auto;z-index:11}
+.cf-tour #hud>*{pointer-events:auto}
+.cf-tour #hud #brand{margin-right:auto;flex:0 0 auto;text-shadow:0 2px 8px #08152955}
+.cf-tour #hud .seg.dial,.cf-tour #sceneTools .season-menu{display:flex;gap:4px;border-radius:26px;padding:4px;background:#102338d9;border:1px solid #fff5df5c;backdrop-filter:blur(12px);box-shadow:0 4px 16px #0c172633;align-items:stretch;box-sizing:border-box}
+.cf-tour #sceneTools .season-menu{grid-column:1/-1;border-radius:13px}
+.cf-tour #hud .dial button,.cf-tour #sceneTools .seg button{display:flex;align-items:center;justify-content:center;flex:1;gap:7px;min-height:38px;min-width:56px;border-radius:22px;white-space:nowrap;font:550 15px/1.2 var(--cf-sans);color:#fffcf4;padding:7px 16px;border:none;background:none}
+.cf-tour #hud .dial [data-tod]:before{content:'';display:inline-block;width:10px;height:10px;border-radius:50%;border:1px solid currentColor}
+.cf-tour #hud .dial [data-tod="0"]:before{background:#ffe3aa;border-color:#ffe3aa;box-shadow:0 0 8px #fef3a6}
+.cf-tour #hud .dial [data-tod="1"]:before{background:linear-gradient(#cc722f 55%,transparent 56%);border-bottom-color:transparent}
+.cf-tour #hud .dial [data-tod="2"]:before{border:none;box-shadow:inset 4px -1px currentColor}
+.cf-tour #hud .dial [aria-pressed=true],.cf-tour #sceneTools .seg button[aria-pressed=true]{background:linear-gradient(#ffedc9,#f4cf91);color:#252736;font-weight:700}
+.cf-tour #hud .dial [data-tod="0"][aria-pressed=true]:before{border-color:#ad722d;background:#c88734}
+.cf-tour #cleanView{font-size:14px;padding:12px 17px;display:flex;gap:9px;border:var(--cf-edge);background:#102338da;border-radius:30px}
+body.cf-tour.clean-view :is(#cf-dock,#pins,#vista,#brand,.dial,#studyPassport){display:none!important}
+body.cf-tour.clean-view #cleanView{margin-left:auto}
+body.cf-tour.quiet-pins #pins{display:none}
+body.cf-tour #nav{position:fixed;inset:auto auto var(--cf-tray) 50%;transform:translateX(-50%);display:grid;grid-template-columns:1fr 1fr;z-index:66;max-height:calc(100dvh - var(--cf-tray) - 26px);width:min(94vw,450px);padding:13px;gap:8px;box-sizing:border-box;overflow:auto;box-shadow:var(--cf-shadow);background:var(--cf-panel);opacity:1;pointer-events:auto}
+body.cf-tour:not([data-tray="nav"]) #nav{display:none!important}
+body.cf-tour #nav :is(button,a.nav-goods){display:flex;align-items:center;flex-direction:row;justify-content:center;gap:8px;font-size:15px;padding:11px;background:#ffffff0d}
+body.cf-tour #cf-dock #cf-dock-menu{display:flex}
+body.cf-tour #cf-dock{border-radius:22px;border-color:#fff1cd4f;background:linear-gradient(135deg,#1e3549ed,#0e2034f2)}
+body.cf-tour #cf-dock #voyage{background:linear-gradient(#ffefce,#edc785);color:#192534;box-shadow:inset 0 -2px 0 #ae784970,0 3px 9px #07131a55;font-weight:720}
+body.cf-tour #cf-dock #voyage svg{fill:currentColor;width:18px}
+body.cf-tour #sceneTools #cinemaOpen,body.cf-tour.cine #cf-dock :is(#voyage,#tourPhoto),body.cf-tour.cine #sceneTools #tourSilent{display:none}
+body.cf-tour #cf-dock button{font-size:15px;padding:11px 18px}
+body.cf-tour.cine #cf-dock{opacity:.75}
+body.cf-tour.cine #cf-dock:is(:focus-within,:hover){opacity:1}
+body.cf-tour #newSpaces #allPlaces{grid-column:1/-1;justify-content:center;background:#ffe6b419;color:var(--cf-metal)}
+.cf-tour #newSpaces button[data-visit] img{width:68px;height:51px}
+.cf-tour #sceneTools #tourSilent{color:var(--cf-metal);gap:7px}
+body.cf-tour #sceneTools #cf-views button{padding:8px}
+.cf-tour #sceneTools #cf-views>button span{font-size:14px}
+body.cf-tour.illustrated-tour:not(.photo-mode) #nogl:not(.landscape-preview) .fallback-welcome{display:none!important}
+body.cf-tour:not(.cine):not(.photo-mode) #nogl:after{display:none}
+body.cf-tour.cine #nogl{z-index:4}
+body.cf-tour #nogl.landscape-preview>img{height:100%;width:100%;object-fit:cover}
+#theatre{position:fixed;inset:0;z-index:3;overflow:hidden;background:#0b1d33;isolation:isolate}
+#theatre:before{content:'';position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,#09192ede,#10233995 27%,#11243910 61%,transparent 97%);pointer-events:none}
+#skyscape{display:block;width:100%;height:100%;position:absolute;inset:0}
+#turntable{position:absolute;isolation:isolate;z-index:2;width:61vw;height:calc(100dvh - 210px);right:3.7vw;top:92px;display:grid;place-items:center;user-select:none}
+#turntable:before{content:'';position:absolute;bottom:2%;left:12%;width:76%;height:17%;background:radial-gradient(ellipse,#040f24ae 0%,transparent 70%);filter:blur(8px);z-index:-1}
+#tourObject,#tourPoster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#tourObject:active{cursor:grabbing}
+#tourObject{filter:drop-shadow(0 16px 24px #141c3459)}
+.model-ready #tourPoster,.still-model #tourObject,.still-model #lensButtons,.still-model .turn-help{display:none}
+#tourObject:focus-visible{outline:2px solid #ffdf96;outline-offset:-3px;border-radius:30px}
+#lensButtons{position:absolute;z-index:4;right:2.3vw;top:50%;transform:translateY(-50%);border:var(--cf-edge);border-radius:50px;padding:4px;box-shadow:0 10px 28px #0002;backdrop-filter:blur(16px);background:#102339cf;display:grid;gap:2px}
+#lensButtons button{height:44px;width:44px;font:400 23px var(--cf-sans);color:#fff7e9;border-radius:50%}
+#lensButtons button:hover{background:#ffffff23}
+.turn-help{position:absolute;bottom:-6px;pointer-events:none;font-size:14px;letter-spacing:.01em;color:#fff6de;text-shadow:0 1px 4px #091624}
+.turn-help:before{content:'↔';margin-right:9px;font-size:19px}
+#vista{position:fixed;left:var(--frame);width:32%;top:49%;transform:translateY(-50%);z-index:9;pointer-events:none;color:#fffaf0;word-break:keep-all;text-shadow:0 2px 15px #10183255}
+.v-number{display:flex;align-items:center;gap:13px;color:#ffdda0;font:590 13px/1.5 var(--cf-sans);letter-spacing:.14em;margin-bottom:22px}
+#roomIndex{font-variant-numeric:tabular-nums;letter-spacing:.075em;white-space:nowrap}
+.v-number i{display:block;width:38px;height:1px;background:currentColor;flex-shrink:0}
+#roomName{font:650 clamp(40px,4.15vw,80px)/1.17 var(--cf-sans);letter-spacing:-.056em;color:#fffaf0;margin:0;text-wrap:balance}
+#roomText{margin:18px 0 32px;font:460 clamp(17px,1.42vw,24px)/1.65 var(--cf-sans);color:#f9f3e9;max-width:22em;letter-spacing:-.015em;text-wrap:pretty}
+.v-steps{pointer-events:auto;display:flex;align-items:center;gap:9px;width:max-content}
+.v-steps button{background:#0d1b3269;backdrop-filter:blur(16px);border:1px solid #fff0cf66;font:450 23px/1.1 var(--cf-sans);border-radius:50%;width:47px;height:47px;color:#fff6e0;box-shadow:0 4px 16px #06152a22}
+.v-steps #vInfo{border-radius:28px;width:auto;padding:0 20px;font-size:16px;font-weight:570;display:flex;gap:16px;align-items:center}
+.v-steps button:hover,.v-steps button:focus-visible{background:#f7dab0;color:#172838;text-shadow:none}
+body.cf-tour:not(.illustrated-tour) #vista{top:auto;bottom:calc(var(--cf-tray) + 16px);left:3vw;transform:none;max-width:400px;width:max-content;background:linear-gradient(115deg,#081827e3,#101f339c);padding:18px 22px;border-radius:21px;border:var(--cf-edge);backdrop-filter:blur(14px);box-shadow:var(--cf-shadow)}
+body.cf-tour:not(.illustrated-tour) #roomText{display:none}
+body.cf-tour:not(.illustrated-tour) #roomName{font-size:28px;margin:6px 0 13px}
+body.cf-tour:not(.illustrated-tour) .v-number{font-size:10px;margin:0}
+body.cf-tour:not(.illustrated-tour) .v-steps button{height:44px}
+body.cf-tour #gGrid .card img.architecture{display:block;height:165px;width:100%;object-fit:contain;border-radius:13px;background:radial-gradient(ellipse at center,#475663,#0f2133);margin:0 0 18px}
+body.cf-tour #drawer{z-index:20}
+body.cf-tour #drawer #dEn{margin-bottom:16px}
+body.cf-tour #drawer #dLead{margin:16px 0}
+body.cf-tour #drawer #dClose{top:12px;right:12px}
+body.cf-tour :is(#vInfo,#vNext,#vBefore,#lensButtons button,#cleanView):focus-visible{outline:3px solid var(--cf-metal);outline-offset:2px}
+body.cf-tour:is(.cine,.photo-mode,.flying,.inside-study) :is(#vista,#theatre),body.cf-tour:has(#nogl.landscape-preview) :is(#vista,#theatre),body.cf-tour:has(#drawer:not([hidden]),.veil:not([hidden])) #vista,body.cf-tour:not([data-tray=""]) #vista{display:none}
+body.cf-tour:has(#drawer:not([hidden])) #theatre #turntable{right:auto;left:2vw;width:calc(97vw - 490px)}
+body.cf-tour:has(#drawer:not([hidden])) #lensButtons{right:auto;left:2vw}
+body.cf-tour:has(#drawer:not([hidden])) .turn-help{display:none}
+body.cf-tour #studyPassport{top:100px;max-height:calc(100dvh - 235px);overflow-y:auto}
+body.cf-tour.cine #hud{visibility:hidden}
+body.cf-tour.cine #filmChapter{opacity:1}
+body.cf-tour.cine #l3{bottom:calc(var(--cf-tray) + 8px)}
+@media(max-width:1080px){
+ body.cf-tour:has(#drawer:not([hidden])) #turntable{width:90%;left:5%;top:48px;height:calc(32dvh - 52px)}
+ body.cf-tour:has(#drawer:not([hidden])) #hud{display:none}
+ body.cf-tour:has(#drawer:not([hidden])) #lensButtons{top:14dvh}
+ body.cf-tour:has(#drawer:not([hidden])) #drawer{max-height:68dvh}
+ body.cf-tour #cf-dock button{padding-inline:13px}
+}
+@media(min-width:781px) and (max-width:1050px){#turntable{width:56vw;right:5vw}#vista{width:37%}#roomName{font-size:4.3vw}#lensButtons{right:10px}}
+@media(max-width:780px) and (orientation:portrait){
+ .cf-tour{--frame:5.3vw}
+ .cf-tour #hud{padding:calc(14px + env(safe-area-inset-top,0px)) 4.5vw 12px;gap:5px}
+ .cf-tour #brand{gap:8px}
+ .cf-tour #brand .cm{width:30px;height:36px}
+ .cf-tour #brand b{font-size:15px;letter-spacing:.125em}
+ .cf-tour #brand em{font-size:8px;letter-spacing:.29em}
+ .cf-tour #hud .seg.dial{gap:0;padding:3px}
+ .cf-tour #hud .seg.dial button{min-width:42px;padding:5px 12px;font-size:14px;gap:5px}
+ .cf-tour #hud .seg.dial [data-tod]:before{display:none}
+ #theatre:before{background:linear-gradient(0deg,#081626 0%,#0b182908 54%,transparent 89%)}
+ #turntable{top:calc(62px + env(safe-area-inset-top,0px));width:100%;height:calc(100dvh - clamp(318px,39vh,375px) - env(safe-area-inset-bottom,0px) - env(safe-area-inset-top,0px));right:0}
+ #turntable .turn-help{font-size:12px;bottom:-5px}
+ #turntable .turn-help:before{font-size:14px}
+ #lensButtons{top:calc(76px + env(safe-area-inset-top,0px));right:4vw;transform:none;display:flex;padding:1px}
+ #lensButtons button{width:38px;height:38px;font-size:19px}
+ #vista{width:90%;left:5%;top:auto;transform:none;bottom:calc(var(--cf-tray) + 6px);text-align:left}
+ .v-number{gap:8px;font-size:11px;letter-spacing:.12em;margin-bottom:6px}
+ #roomName{font-size:clamp(25px,7vw,38px);margin:0}
+ #roomText{font-size:16px;line-height:1.48;margin:7px 0 13px;max-width:100%}
+ .v-steps{gap:7px}
+ .v-steps button{width:44px;height:44px}
+ .v-steps #vInfo{font-size:15px;gap:9px}
+ body.cf-tour #cf-dock{width:min(96vw,560px);padding:4px}
+ body.cf-tour #cf-dock button{padding:8px 1px;font-size:13px;gap:5px}
+ body.cf-tour #cf-dock #voyage{flex-grow:1.65}
+ body.cf-tour #cf-dock #tourPhoto{display:none}
+ body.cf-tour #sceneTools #cinemaOpen{display:flex}
+ body.cf-tour #cleanView{padding:8px;width:40px;height:40px;align-items:center;justify-content:center}
+ body.cf-tour #cleanView span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ body.cf-tour:not(.illustrated-tour) #vista{max-width:calc(100vw - 36px);padding:12px 14px;bottom:var(--cf-tray);left:18px}
+ body.cf-tour:not(.illustrated-tour) #vista .v-number{display:none}
+ body.cf-tour:not(.illustrated-tour) #roomName{font-size:21px;margin:0 0 7px}
+ body.cf-tour:not(.illustrated-tour) #vista button{height:40px}
+ body.cf-tour #drawer{position:fixed;bottom:0;top:auto;right:0;left:0}
+}
+@media(max-width:370px){
+ body.cf-tour #cf-dock button{font-size:12px}
+ body.cf-tour #hud .seg.dial button{padding:4px 9px;min-width:36px}
+ body.cf-tour #brand b{font-size:13px}
+ body.cf-tour #brand .cm{width:25px}
+ body.cf-tour #brand em{font-size:7px}
+ #roomText{font-size:14px}
+}
+@media(max-height:710px) and (orientation:portrait){
+ #roomText{display:none}
+ #turntable{height:calc(100dvh - 282px - env(safe-area-inset-bottom,0px))}
+ #vista{bottom:var(--cf-tray)}
+ .v-steps{margin-top:10px}
+ #turntable .turn-help{display:none}
+ .v-number{font-size:10px}
+}
+@media(orientation:landscape) and (max-height:570px){
+ body.cf-tour #hud{padding:6px 14px}
+ body.cf-tour #cf-dock button{font-size:13px;padding:4px 11px}
+ #turntable{top:30px;height:calc(100dvh - 88px);width:54vw;right:6vw}
+ #turntable .turn-help{display:none}
+ #roomName{font-size:28px}
+ #roomText{display:none}
+ .v-number{font-size:10px;margin-bottom:9px}
+ #vista{width:39vw;top:47%}
+ #lensButtons{right:9px;top:46%}
+ .v-steps{margin-top:17px}
+ .v-steps #vInfo{font-size:14px;padding:0 10px;gap:5px}
+ body.cf-tour #cf-dock #tourPhoto{display:none}
+ body.cf-tour #sceneTools #cinemaOpen{display:flex}
+}
+body.cf-tour #hud .dial button:before{flex:none}
+body.cf-tour #hud .dial [data-tod="1"]:before{width:12px;min-width:12px;border-radius:50% 50% 0 0;border-bottom:1px solid currentColor;height:7px;background:#d79243}
+body.cf-tour #hud .dial [data-tod="1"]{min-width:74px}
+body.cf-tour #nav a.nav-goods{box-sizing:border-box}
+body.cf-tour #hud:has(#cleanView){flex-wrap:nowrap}
+body.cf-tour #cf-dock button:focus-visible{outline-offset:1px}
+@media(max-width:1080px){
+ body.cf-tour:has(#drawer:not([hidden])) #theatre #turntable{width:92vw;left:4vw;height:30dvh;top:1dvh;right:auto}
+ body.cf-tour:has(#drawer:not([hidden])) #theatre #lensButtons{display:none}
+}
+@media(max-width:780px) and (orientation:portrait){
+ body.cf-tour #hud .dial [data-tod="1"]{min-width:42px}
+ body.cf-tour #turntable .turn-help{display:none}
+ body.cf-tour #lensButtons button{width:42px;height:42px}
+ body.cf-tour #roomText{font-size:clamp(14px,4vw,17px)}
+ body.cf-tour #turntable{top:calc(72px + env(safe-area-inset-top,0px));height:calc(100dvh - 344px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))}
+}
+@media(max-width:780px) and (max-height:710px) and (orientation:portrait){
+ body.cf-tour #theatre #turntable{height:calc(100dvh - 285px);top:82px}
+}
+body.cf-tour:has(#drawer:not([hidden])) #hud #cleanView{display:none}
+body.cf-tour #hud>#brand{cursor:pointer}
+body.cf-tour.cine #filmResume{display:none}
+body.cf-tour.cine.film-focus #filmFocusExit{opacity:1}
+@media(max-width:360px){
+ body.cf-tour #hud{padding-inline:9px}
+ body.cf-tour #hud #brand{gap:4px}
+}

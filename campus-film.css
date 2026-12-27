@@ -1,0 +1,89 @@
+/* Film edition: quiet typography and uninterrupted artwork. */
+#illustratedFilm{position:absolute;inset:0;width:100%;height:100%;display:none}
+body.illustrated-tour.cine #illustratedFilm{display:block}
+body.illustrated-tour.cine #nogl>img,body.illustrated-tour.cine .fallback-welcome{display:none}
+body.illustrated-tour.cine #skipTour{display:block!important}
+#fallbackPlay{display:inline-block;padding:14px 22px;background:#e7c98b;color:#152b36;border:1px solid #e7c98b;border-radius:5px;font-size:14px;font-weight:600;margin:0 10px 10px 0}
+#fallbackGuide{background:rgba(8,17,31,.3);color:#f5e9cf;border-color:#ddc69970}
+#nogl{max-width:none!important}
+#filmEnd{position:absolute;inset:0;z-index:8;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:rgba(8,17,31,.78);backdrop-filter:blur(8px);padding:28px}
+#filmEnd p{position:static;transform:none;width:auto;font:12px Georgia,serif;letter-spacing:.2em;color:#e7c98b;margin:0 0 24px}
+#filmEnd h2{font:400 clamp(26px,4vw,52px)/1.55 'Gowun Batang',serif;margin:0 0 32px}
+#filmEnd button{border:1px solid #ddc69970;border-radius:6px;background:#152b36;padding:14px 20px;margin:5px;font-size:14px}
+#filmEnd button:first-child{background:#e7c98b;color:#152b36}
+#filmChapter{display:none;position:fixed;top:32px;left:max(6vw,20px);right:max(6vw,20px);z-index:8;pointer-events:none;color:#e8d4ab;font:10px 'IBM Plex Sans KR',sans-serif;letter-spacing:.2em}
+#filmChapter>div{height:2px;background:#f3e1c42b;margin-top:11px;width:160px}
+#filmChapter i{display:block;height:100%;background:#e7c98b;width:0;transition:width .1s linear}
+body.cine #filmChapter{display:block}
+body.cine #sceneTools{bottom:94px;background:rgba(8,17,31,.64);border-color:#f2e3c923;opacity:.65;transition:opacity .2s}
+body.cine #sceneTools:hover,body.cine #sceneTools:focus-within{opacity:1}
+body.cine #sceneTools a,body.cine #qualityStatus,body.cine #sceneTools label[for="quality"],body.cine #quality,body.cine #cinemaOpen{display:none}
+body.cine #l3{bottom:155px;max-width:78vw}
+body.cine #l3:before{content:'';position:absolute;z-index:-1;inset:-34px -70px;background:radial-gradient(ellipse at 25% 60%,#07111c6b,transparent 72%);pointer-events:none}
+body.cine #l3 strong{font-size:clamp(26px,4.1vw,52px)}
+body.cine #l3 strong.sc{font-size:clamp(42px,6vw,76px)}
+body.cine #l3 small{font-size:10px;letter-spacing:.25em}
+body.cine #l3 span{font-size:clamp(13px,1.35vw,16px);line-height:1.7}
+body.cine #skipTour{bottom:25px;right:24px}
+body.cine.hide-film-titles #l3{visibility:hidden}
+body.photo-mode #filmChapter{display:none}
+@media(max-width:760px){
+ #filmChapter{top:25px;left:22px;right:22px}
+ #filmChapter>div{width:110px}
+ body.cine #sceneTools{bottom:174px;right:14px;left:14px;max-width:none;justify-content:center;opacity:.9;padding:6px}
+ body.cine #sceneTools .chapter-control{flex:1;min-width:130px}
+ body.cine #sceneTools select{max-width:100%;width:100%;min-width:0}
+ body.cine #sceneTools .chapter-control>span{display:none}
+ body.cine #sceneTools button{font-size:11px;padding:6px}
+ body.cine #l3{bottom:246px;left:22px;max-width:calc(100vw - 44px);width:calc(100vw - 44px)}
+ body.cine #l3 strong{font-size:30px}
+ body.cine #l3 strong.sc{font-size:43px}
+ body.cine #l3 span{font-size:12px;max-width:300px}
+ body.cine #skipTour{top:auto;bottom:24px!important;right:50%;transform:translateX(50%);white-space:nowrap;font-size:11px}
+ #nogl .fallback-welcome{top:25%}
+ #nogl .fallback-welcome h1{font-size:36px}
+ #fallbackPlay,#fallbackGuide{font-size:13px;padding:12px 16px}
+}
+@media(max-height:540px) and (min-width:761px){body.cine #l3{bottom:116px}body.cine #l3 strong{font-size:32px}body.cine #sceneTools{bottom:68px}#filmChapter{top:18px}}
+@media(prefers-reduced-motion:reduce){#filmChapter i,#sceneTools{transition:none}}
+body.illustrated-tour #sceneTools{display:flex}
+body.cine .campus-find-launch{display:none}
+/* Animated film edition. */
+#filmChapter .film-act{font:400 13px/1.5 'Gowun Batang',serif;letter-spacing:.08em;display:inline-block}
+#filmChapter small{font:9px/1.5 'IBM Plex Sans KR',sans-serif;letter-spacing:.18em;margin-left:16px;color:#f3e4c785}
+#filmFocusExit{display:none}
+body.cine.film-focus #filmChapter,body.cine.film-focus #player,body.cine.film-focus #sceneTools,body.cine.film-focus #skipTour,body.cine.film-focus #hud{visibility:hidden;pointer-events:none}
+body.cine.film-focus #filmFocusExit{display:block;position:fixed;right:24px;top:24px;z-index:50;border:1px solid #e3cd9940;border-radius:20px;padding:9px 14px;background:#08111d80;color:#ebdcc0;font-size:11px;opacity:.45}
+body.cine.film-focus #filmFocusExit:hover,body.cine.film-focus #filmFocusExit:focus-visible{opacity:1}
+#filmEnd.film-ending{position:fixed;inset:0;max-width:none;max-height:none;width:100vw;height:100dvh;margin:0;border:0;border-radius:0;padding:0;overflow:auto;background:#07151c;color:#f8efd9;display:block;backdrop-filter:none;box-sizing:border-box}
+#filmEnd.film-ending::backdrop{background:#07151c}
+.film-ending .ending-art{position:absolute;inset:0;background:linear-gradient(90deg,#07151cf5 0%,#07151ce0 38%,#07151c55 75%),url('assets/campus-20261026/campus.webp') center/cover no-repeat;animation:endingReveal 1.6s ease both}
+.film-ending .ending-copy{position:relative;z-index:1;min-height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;padding:7vh 9vw;box-sizing:border-box}
+#filmEnd.film-ending .ending-overline{position:static;transform:none;font:11px/1.5 Georgia,serif;letter-spacing:.3em;color:#d8bb81;margin:0 0 24px;width:auto}
+.ending-rule{height:1px;width:70px;background:#d5b77d;margin-bottom:28px}
+#filmEnd.film-ending h2{font:400 clamp(36px,4.5vw,68px)/1.5 'Gowun Batang',serif;letter-spacing:-.04em;margin:0 0 16px}
+#filmEnd.film-ending .ending-name{position:static;transform:none;width:auto;font:400 clamp(24px,3vw,43px)/1.4 'Pinyon Script',Georgia,serif;color:#d8bb81;letter-spacing:0;margin:0 0 30px}
+#filmEnd.film-ending .ending-note{position:static;transform:none;width:auto;text-align:left;font:13px/1.9 'IBM Plex Sans KR',sans-serif;letter-spacing:0;color:#d1d2c9;margin:0 0 30px}
+#filmEnd.film-ending .ending-actions{display:flex;gap:10px;flex-wrap:wrap}
+#filmEnd.film-ending button{border:1px solid #d8bb8155;border-radius:5px;padding:14px 20px;margin:0;background:#0d2632aa;color:#eee0c2;font-size:12px;min-height:46px}
+#filmEnd.film-ending button:first-child{background:#e3cc9a;color:#142d32;border-color:#e3cc9a}
+@keyframes endingReveal{from{opacity:0;transform:scale(1.025)}to{opacity:1;transform:none}}
+@media(max-width:760px){#filmChapter .film-act{font-size:12px}#filmChapter small{font-size:8px;margin-left:12px}body.cine #sceneTools{gap:3px}body.cine #sceneTools .chapter-control{flex:1 1 100%;margin-bottom:2px}body.cine #sceneTools .chapter-control select{font-size:12px}body.cine #l3{bottom:280px}#filmEnd.film-ending .ending-copy{padding:65px 28px}#filmEnd.film-ending .ending-art{background-image:linear-gradient(#07151c99,#07151cf0 75%),url('assets/campus-20261026/campus.webp');background-position:65% center}#filmEnd.film-ending h2{font-size:38px}#filmEnd.film-ending .ending-note{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.film-ending .ending-art{animation:none}}
+
+/* Explicit resume affordance for a paused film. */
+#filmResume{position:fixed;z-index:45;top:20px;right:24px;padding:11px 17px;border:1px solid #e7c98b88;border-radius:24px;color:#f8edda;background:#102333de;font:12px 'IBM Plex Sans KR',sans-serif;box-shadow:0 6px 24px #0004;cursor:pointer}
+#filmResume[hidden]{display:none}
+#filmResume:focus-visible{outline:2px solid #f3d296;outline-offset:4px}
+@media(max-width:760px){#filmResume{top:74px;right:16px;font-size:11px;padding:9px 13px}}
+
+/* Always distinguish the live 3D scene from the illustrated fallback. */
+#renderMode{position:fixed;right:24px;top:78px;z-index:60;display:flex;align-items:center;gap:12px;max-width:calc(100vw - 32px);padding:9px 14px;border:1px solid #ddc99966;border-radius:8px;background:#0b1a2ee8;color:#f2e7cc;font:12px/1.5 system-ui,sans-serif;box-shadow:0 4px 20px #0003}
+#renderMode strong{font-weight:500;white-space:nowrap}
+#renderMode a{color:#f8d894;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+#renderMode a:focus-visible{outline:2px solid #f8d894;outline-offset:4px}
+#nogl .fallback-welcome .render-help{max-width:540px;margin:22px auto 0;font-size:13px;line-height:1.7;color:#dfd4bf}
+body.cine.film-focus #renderMode{visibility:hidden;pointer-events:none}
+@media(max-width:760px){#renderMode{right:12px;top:82px;padding:7px 10px;font-size:11px}}
+
+.landscape-preview .fallback-welcome{display:none}#surroundingsSelect{max-width:170px}.film-ending .ending-art{background-image:linear-gradient(90deg,#07151cf5 0%,#07151ce0 38%,#07151c55 75%),url('assets/surroundings-20261102/overview.webp')}

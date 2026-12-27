@@ -1,0 +1,386 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" role="img" aria-labelledby="title desc">
+<title id="title">McKay University 캠퍼스 안내도</title><desc id="desc">남쪽 정문에서 루멘 광장과 시계탑을 지나 북쪽 학생 생활 구역으로 이어지는 20개 공간의 위치도</desc>
+<defs>
+<linearGradient id="land" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#edf2dc"/><stop offset="1" stop-color="#e4eacf"/></linearGradient>
+<pattern id="lawn" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V12" stroke="#bdd3a6" stroke-width="5" opacity=".34"/></pattern>
+<g id="tree"><ellipse cx="3" cy="3" rx="8" ry="3.4" fill="#759c74" opacity=".28"/><path d="M0 5v-9" stroke="#876d4b" stroke-width="2"/><path d="M0-16C-4-16-9-8-8-4C-7 2 6 3 8-4C8-9 3-16 0-16Z" fill="#80a789"/><path d="M0-16C6-13 11-4 6-1L0 0Z" fill="#648f77"/></g>
+<g id="pine"><ellipse cx="3" cy="3" rx="8" ry="3.4" fill="#759c74" opacity=".25"/><path d="M0 5V-6" stroke="#80694e" stroke-width="2"/><path d="M0-19L-7-6h3l-4 6H8L4-6h3Z" fill="#668d77"/><path d="M0-19L7-6H4l4 6H0Z" fill="#527966"/></g>
+</defs><rect width="900" height="660" fill="url(#land)"/>
+<path d="M0 16Q165 64 235 18T480 14T710 12T900 22V0H0ZM0 215Q51 188 59 232T83 325Q49 394 0 396ZM900 194Q813 125 799 232T852 355L900 386Z" fill="#d1e0c1"/>
+<g fill="#d9e5c9" stroke="#b8cbaa" stroke-width="1">
+<rect x="224" y="332" width="130" height="37" rx="11"/><rect x="224" y="332" width="130" height="37" rx="11" fill="url(#lawn)"/>
+<rect x="547" y="332" width="129" height="37" rx="11"/><rect x="547" y="332" width="129" height="37" rx="11" fill="url(#lawn)"/>
+<rect x="348" y="493" width="74" height="73" rx="11"/><rect x="348" y="493" width="74" height="73" rx="11" fill="url(#lawn)"/>
+<rect x="478" y="493" width="74" height="73" rx="11"/><rect x="478" y="493" width="74" height="73" rx="11" fill="url(#lawn)"/>
+<rect x="351" y="390" width="69" height="54" rx="11"/><rect x="351" y="390" width="69" height="54" rx="11" fill="url(#lawn)"/>
+<rect x="480" y="390" width="69" height="54" rx="11"/><rect x="480" y="390" width="69" height="54" rx="11" fill="url(#lawn)"/>
+<rect x="148" y="241" width="175" height="59" rx="11"/><rect x="148" y="241" width="175" height="59" rx="11" fill="url(#lawn)"/>
+<rect x="581" y="240" width="170" height="63" rx="11"/><rect x="581" y="240" width="170" height="63" rx="11" fill="url(#lawn)"/>
+</g>
+<g stroke="#cfbf9d" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M450.0 657.8 L450.0 67.1" />
+<path d="M117.2 106.7 L789.1 106.7" />
+<path d="M180.0 203.0 L737.3 203.0" />
+<path d="M194.1 340.0 L699.6 340.0" />
+<path d="M187.8 464.1 L671.4 464.1" />
+<path d="M293.0 526.2 L293.0 467.3" />
+<path d="M537.9 542.2 L537.9 465.2" />
+<path d="M450.0 242.6 L316.5 242.6 L316.5 269.4" />
+<path d="M450.0 242.6 L583.5 242.6 L583.5 269.4" />
+<path d="M112.4 498.4 L186.2 498.4 L186.2 464.1" />
+<path d="M245.9 174.1 L335.4 174.1" />
+<path d="M335.4 160.2 L335.4 203.0" />
+<path d="M245.9 160.2 L245.9 203.0" />
+<path d="M450.0 163.4 L450.0 203.0" />
+<path d="M607.0 163.4 L607.0 203.0" />
+<path d="M718.5 177.4 L718.5 203.0" />
+<path d="M299.3 65.0 L299.3 106.7" />
+<path d="M450.0 67.1 L450.0 106.7" />
+<path d="M605.4 65.0 L605.4 106.7" />
+<path d="M154.8 67.1 L154.8 106.7" />
+<path d="M743.6 68.2 L743.6 106.7" />
+</g>
+<g stroke="#fff4d9" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M450.0 657.8 L450.0 67.1" />
+<path d="M117.2 106.7 L789.1 106.7" />
+<path d="M180.0 203.0 L737.3 203.0" />
+<path d="M194.1 340.0 L699.6 340.0" />
+<path d="M187.8 464.1 L671.4 464.1" />
+<path d="M293.0 526.2 L293.0 467.3" />
+<path d="M537.9 542.2 L537.9 465.2" />
+<path d="M450.0 242.6 L316.5 242.6 L316.5 269.4" />
+<path d="M450.0 242.6 L583.5 242.6 L583.5 269.4" />
+<path d="M112.4 498.4 L186.2 498.4 L186.2 464.1" />
+<path d="M245.9 174.1 L335.4 174.1" />
+<path d="M335.4 160.2 L335.4 203.0" />
+<path d="M245.9 160.2 L245.9 203.0" />
+<path d="M450.0 163.4 L450.0 203.0" />
+<path d="M607.0 163.4 L607.0 203.0" />
+<path d="M718.5 177.4 L718.5 203.0" />
+<path d="M299.3 65.0 L299.3 106.7" />
+<path d="M450.0 67.1 L450.0 106.7" />
+<path d="M605.4 65.0 L605.4 106.7" />
+<path d="M154.8 67.1 L154.8 106.7" />
+<path d="M743.6 68.2 L743.6 106.7" />
+</g>
+<g stroke="#ede4c9" stroke-width="4"><path d="M357 494l62 70m0-70l-62 70m127-70l62 70m0-70l-62 70"/></g>
+<g transform="translate(450 464)"><ellipse rx="43" ry="27" fill="#d9cdb2"/><ellipse rx="36" ry="22" fill="#f2e7cf"/><ellipse rx="14" ry="8" fill="#73aeac"/><ellipse cy="-2" rx="9" ry="4" fill="#a9d1c9"/><path d="M-5-2Q-1-12 0-14Q2-10 5-2" fill="none" stroke="#f0f8e9" stroke-width="1.8"/></g>
+<ellipse cx="214" cy="580" rx="90" ry="36" fill="#b5cdc0"/><ellipse cx="214" cy="578" rx="85" ry="32" fill="#8abbbc"/><path d="M180 578q10-3 20 0m23 7q12-3 24 0m-45-19q8-2 16 0" fill="none" stroke="#c2e1d7" stroke-width="2"/>
+<g transform="translate(757 507)"><rect x="-36" y="-43" width="72" height="86" rx="23" fill="#c88b75"/><rect x="-28" y="-35" width="56" height="70" rx="18" fill="#94b595"/><g fill="none" stroke="#dee9cd" stroke-width="1.4"><rect x="-21" y="-30" width="42" height="60"/><path d="M-21 0H21M-11-30v8h22v-8m-22 60v-8h22v8"/><circle r="7"/></g></g>
+<use href="#tree" transform="translate(20.2 34.2) scale(0.46)"/>
+<use href="#tree" transform="translate(75.0 38.0) scale(0.53)"/>
+<use href="#tree" transform="translate(87.9 58.6) scale(0.57)"/>
+<use href="#pine" transform="translate(47.4 130.2) scale(0.48)"/>
+<use href="#pine" transform="translate(10.7 29.0) scale(0.66)"/>
+<use href="#tree" transform="translate(10.9 107.4) scale(0.81)"/>
+<use href="#tree" transform="translate(84.5 25.8) scale(0.46)"/>
+<use href="#tree" transform="translate(7.2 103.5) scale(0.75)"/>
+<use href="#tree" transform="translate(74.1 61.2) scale(0.61)"/>
+<use href="#tree" transform="translate(46.6 43.4) scale(0.58)"/>
+<use href="#pine" transform="translate(86.8 43.0) scale(0.71)"/>
+<use href="#tree" transform="translate(28.5 87.6) scale(0.70)"/>
+<use href="#tree" transform="translate(14.3 150.3) scale(0.73)"/>
+<use href="#tree" transform="translate(85.3 113.0) scale(0.60)"/>
+<use href="#pine" transform="translate(84.3 19.5) scale(0.64)"/>
+<use href="#pine" transform="translate(73.2 146.5) scale(1.04)"/>
+<use href="#pine" transform="translate(56.6 67.0) scale(0.56)"/>
+<use href="#pine" transform="translate(54.3 40.0) scale(0.75)"/>
+<use href="#tree" transform="translate(59.3 127.1) scale(0.88)"/>
+<use href="#pine" transform="translate(83.3 97.5) scale(0.57)"/>
+<use href="#tree" transform="translate(39.4 22.3) scale(0.84)"/>
+<use href="#pine" transform="translate(83.4 21.5) scale(0.66)"/>
+<use href="#pine" transform="translate(73.1 28.8) scale(0.87)"/>
+<use href="#tree" transform="translate(12.7 107.2) scale(1.04)"/>
+<use href="#pine" transform="translate(79.2 75.4) scale(0.68)"/>
+<use href="#pine" transform="translate(40.2 105.8) scale(0.73)"/>
+<use href="#pine" transform="translate(17.7 19.4) scale(0.81)"/>
+<use href="#tree" transform="translate(84.2 136.1) scale(0.77)"/>
+<use href="#tree" transform="translate(80.5 83.4) scale(0.80)"/>
+<use href="#pine" transform="translate(33.6 109.9) scale(0.74)"/>
+<use href="#pine" transform="translate(65.7 19.9) scale(1.03)"/>
+<use href="#pine" transform="translate(60.6 76.9) scale(0.59)"/>
+<use href="#tree" transform="translate(825.6 15.6) scale(0.60)"/>
+<use href="#tree" transform="translate(835.9 109.4) scale(0.88)"/>
+<use href="#pine" transform="translate(874.0 53.5) scale(0.79)"/>
+<use href="#tree" transform="translate(869.0 33.1) scale(0.91)"/>
+<use href="#pine" transform="translate(847.9 125.1) scale(0.77)"/>
+<use href="#pine" transform="translate(845.6 90.2) scale(0.56)"/>
+<use href="#pine" transform="translate(855.3 54.9) scale(0.71)"/>
+<use href="#pine" transform="translate(859.9 27.2) scale(0.49)"/>
+<use href="#tree" transform="translate(805.9 34.8) scale(0.88)"/>
+<use href="#tree" transform="translate(873.8 86.2) scale(0.66)"/>
+<use href="#tree" transform="translate(866.1 138.3) scale(0.48)"/>
+<use href="#pine" transform="translate(869.7 92.8) scale(0.70)"/>
+<use href="#tree" transform="translate(817.5 45.7) scale(0.56)"/>
+<use href="#tree" transform="translate(835.2 79.7) scale(0.54)"/>
+<use href="#pine" transform="translate(809.5 54.2) scale(0.99)"/>
+<use href="#tree" transform="translate(821.9 25.1) scale(0.48)"/>
+<use href="#pine" transform="translate(873.8 31.1) scale(0.45)"/>
+<use href="#tree" transform="translate(836.9 127.7) scale(0.99)"/>
+<use href="#tree" transform="translate(843.4 117.2) scale(0.48)"/>
+<use href="#pine" transform="translate(863.6 20.1) scale(0.94)"/>
+<use href="#tree" transform="translate(815.4 135.5) scale(0.49)"/>
+<use href="#pine" transform="translate(817.6 28.0) scale(0.48)"/>
+<use href="#pine" transform="translate(818.3 57.8) scale(0.98)"/>
+<use href="#pine" transform="translate(843.1 136.3) scale(1.03)"/>
+<use href="#pine" transform="translate(826.8 49.9) scale(0.90)"/>
+<use href="#pine" transform="translate(862.0 118.3) scale(0.87)"/>
+<use href="#tree" transform="translate(854.9 27.3) scale(0.49)"/>
+<use href="#pine" transform="translate(839.5 17.8) scale(0.94)"/>
+<use href="#pine" transform="translate(813.2 96.5) scale(0.87)"/>
+<use href="#pine" transform="translate(839.1 60.8) scale(0.76)"/>
+<use href="#pine" transform="translate(106.5 257.9) scale(0.84)"/>
+<use href="#pine" transform="translate(43.5 224.4) scale(1.05)"/>
+<use href="#tree" transform="translate(34.2 344.6) scale(0.56)"/>
+<use href="#pine" transform="translate(65.5 214.3) scale(0.69)"/>
+<use href="#pine" transform="translate(67.0 328.2) scale(0.96)"/>
+<use href="#pine" transform="translate(40.3 396.5) scale(0.55)"/>
+<use href="#tree" transform="translate(56.7 260.3) scale(0.84)"/>
+<use href="#tree" transform="translate(51.8 318.1) scale(0.60)"/>
+<use href="#pine" transform="translate(91.1 339.0) scale(0.91)"/>
+<use href="#tree" transform="translate(30.7 310.9) scale(0.53)"/>
+<use href="#pine" transform="translate(44.8 381.1) scale(0.94)"/>
+<use href="#pine" transform="translate(30.3 253.6) scale(0.73)"/>
+<use href="#pine" transform="translate(49.0 355.2) scale(0.79)"/>
+<use href="#pine" transform="translate(80.1 379.3) scale(0.65)"/>
+<use href="#pine" transform="translate(42.7 205.1) scale(0.82)"/>
+<use href="#tree" transform="translate(58.0 386.7) scale(0.80)"/>
+<use href="#tree" transform="translate(105.4 315.4) scale(0.48)"/>
+<use href="#tree" transform="translate(51.0 385.9) scale(0.93)"/>
+<use href="#tree" transform="translate(74.4 341.8) scale(0.89)"/>
+<use href="#tree" transform="translate(38.1 396.3) scale(1.01)"/>
+<use href="#tree" transform="translate(43.7 381.3) scale(0.58)"/>
+<use href="#tree" transform="translate(66.8 253.3) scale(0.94)"/>
+<use href="#pine" transform="translate(30.2 354.4) scale(0.50)"/>
+<use href="#pine" transform="translate(56.4 348.6) scale(0.99)"/>
+<use href="#tree" transform="translate(106.5 316.6) scale(0.65)"/>
+<use href="#tree" transform="translate(74.3 336.0) scale(0.60)"/>
+<use href="#pine" transform="translate(54.5 328.3) scale(0.79)"/>
+<use href="#pine" transform="translate(55.5 381.3) scale(0.58)"/>
+<use href="#pine" transform="translate(85.4 226.6) scale(0.79)"/>
+<use href="#pine" transform="translate(85.5 248.2) scale(0.52)"/>
+<use href="#pine" transform="translate(68.8 290.4) scale(0.61)"/>
+<use href="#tree" transform="translate(77.9 356.8) scale(0.47)"/>
+<use href="#pine" transform="translate(91.6 229.3) scale(0.85)"/>
+<use href="#pine" transform="translate(93.8 368.6) scale(0.56)"/>
+<use href="#pine" transform="translate(106.8 279.9) scale(0.82)"/>
+<use href="#tree" transform="translate(54.7 294.6) scale(0.57)"/>
+<use href="#tree" transform="translate(70.8 237.9) scale(0.61)"/>
+<use href="#tree" transform="translate(98.2 326.2) scale(0.69)"/>
+<use href="#tree" transform="translate(786.5 355.9) scale(1.01)"/>
+<use href="#pine" transform="translate(881.4 308.7) scale(0.79)"/>
+<use href="#tree" transform="translate(829.5 215.8) scale(0.89)"/>
+<use href="#pine" transform="translate(829.0 264.9) scale(0.79)"/>
+<use href="#pine" transform="translate(795.6 243.1) scale(0.57)"/>
+<use href="#tree" transform="translate(844.0 242.4) scale(1.04)"/>
+<use href="#pine" transform="translate(876.3 345.9) scale(0.76)"/>
+<use href="#pine" transform="translate(784.3 349.3) scale(0.85)"/>
+<use href="#tree" transform="translate(871.6 270.1) scale(0.74)"/>
+<use href="#tree" transform="translate(797.4 281.4) scale(0.69)"/>
+<use href="#tree" transform="translate(858.2 268.3) scale(0.95)"/>
+<use href="#tree" transform="translate(813.2 278.0) scale(0.72)"/>
+<use href="#tree" transform="translate(821.3 239.1) scale(1.01)"/>
+<use href="#tree" transform="translate(848.7 340.7) scale(0.72)"/>
+<use href="#tree" transform="translate(781.0 295.6) scale(0.77)"/>
+<use href="#tree" transform="translate(818.4 328.2) scale(0.63)"/>
+<use href="#tree" transform="translate(778.2 249.8) scale(0.63)"/>
+<use href="#tree" transform="translate(841.7 287.8) scale(0.53)"/>
+<use href="#pine" transform="translate(818.9 238.3) scale(0.57)"/>
+<use href="#pine" transform="translate(787.0 247.5) scale(0.81)"/>
+<use href="#tree" transform="translate(805.3 295.9) scale(0.81)"/>
+<use href="#pine" transform="translate(791.1 245.1) scale(0.56)"/>
+<use href="#pine" transform="translate(794.5 220.0) scale(0.94)"/>
+<use href="#tree" transform="translate(847.0 239.6) scale(0.46)"/>
+<use href="#pine" transform="translate(824.4 357.3) scale(0.54)"/>
+<use href="#pine" transform="translate(825.1 311.4) scale(0.46)"/>
+<use href="#tree" transform="translate(810.2 233.0) scale(0.88)"/>
+<use href="#tree" transform="translate(859.0 322.0) scale(1.01)"/>
+<use href="#pine" transform="translate(847.0 362.7) scale(0.47)"/>
+<use href="#tree" transform="translate(867.6 314.6) scale(0.99)"/>
+<use href="#tree" transform="translate(841.1 282.6) scale(0.68)"/>
+<use href="#pine" transform="translate(798.3 325.8) scale(1.03)"/>
+<use href="#pine" transform="translate(882.1 273.4) scale(0.98)"/>
+<use href="#pine" transform="translate(828.8 227.0) scale(0.70)"/>
+<use href="#pine" transform="translate(820.9 306.6) scale(0.77)"/>
+<use href="#pine" transform="translate(831.3 268.2) scale(0.96)"/>
+<use href="#pine" transform="translate(817.0 336.3) scale(0.96)"/>
+<use href="#pine" transform="translate(783.5 325.0) scale(0.95)"/>
+<use href="#tree" transform="translate(827.5 240.6) scale(0.87)"/>
+<use href="#pine" transform="translate(792.6 282.9) scale(1.01)"/>
+<use href="#pine" transform="translate(805.9 302.5) scale(0.85)"/>
+<use href="#tree" transform="translate(830.8 311.0) scale(0.81)"/>
+<use href="#pine" transform="translate(826.3 266.1) scale(0.91)"/>
+<use href="#tree" transform="translate(880.2 332.1) scale(0.71)"/>
+<use href="#tree" transform="translate(803.9 272.5) scale(0.99)"/>
+<use href="#tree" transform="translate(804.6 310.6) scale(0.61)"/>
+<use href="#tree" transform="translate(823.4 319.9) scale(1.02)"/>
+<use href="#pine" transform="translate(811.9 314.0) scale(0.94)"/>
+<use href="#pine" transform="translate(46.5 609.3) scale(0.90)"/>
+<use href="#tree" transform="translate(44.3 596.1) scale(0.84)"/>
+<use href="#tree" transform="translate(12.2 569.2) scale(0.63)"/>
+<use href="#pine" transform="translate(73.8 579.7) scale(0.61)"/>
+<use href="#pine" transform="translate(71.9 580.1) scale(0.84)"/>
+<use href="#pine" transform="translate(103.7 598.3) scale(0.95)"/>
+<use href="#pine" transform="translate(126.5 616.7) scale(1.04)"/>
+<use href="#pine" transform="translate(14.2 572.8) scale(0.52)"/>
+<use href="#tree" transform="translate(108.9 608.9) scale(0.64)"/>
+<use href="#tree" transform="translate(128.3 578.5) scale(0.72)"/>
+<use href="#pine" transform="translate(24.8 578.9) scale(0.75)"/>
+<use href="#tree" transform="translate(41.9 555.8) scale(0.94)"/>
+<use href="#tree" transform="translate(73.5 579.5) scale(0.67)"/>
+<use href="#tree" transform="translate(20.8 607.6) scale(1.03)"/>
+<use href="#pine" transform="translate(59.9 621.1) scale(1.02)"/>
+<use href="#tree" transform="translate(17.4 588.6) scale(0.68)"/>
+<use href="#pine" transform="translate(94.9 570.6) scale(0.60)"/>
+<use href="#tree" transform="translate(99.5 613.4) scale(0.94)"/>
+<use href="#tree" transform="translate(43.3 619.8) scale(0.50)"/>
+<use href="#tree" transform="translate(93.4 616.6) scale(0.63)"/>
+<use href="#pine" transform="translate(95.4 557.1) scale(0.86)"/>
+<use href="#tree" transform="translate(86.4 581.0) scale(0.58)"/>
+<use href="#pine" transform="translate(101.2 590.3) scale(0.89)"/>
+<use href="#tree" transform="translate(103.9 619.5) scale(0.85)"/>
+<use href="#pine" transform="translate(9.7 569.1) scale(0.97)"/>
+<use href="#pine" transform="translate(73.4 553.5) scale(0.70)"/>
+<use href="#tree" transform="translate(73.6 569.5) scale(0.95)"/>
+<use href="#pine" transform="translate(14.0 612.8) scale(0.81)"/>
+<use href="#pine" transform="translate(6.9 598.4) scale(1.02)"/>
+<use href="#pine" transform="translate(20.2 585.5) scale(1.04)"/>
+<use href="#pine" transform="translate(32.7 566.8) scale(0.49)"/>
+<use href="#tree" transform="translate(36.6 590.6) scale(0.94)"/>
+<use href="#pine" transform="translate(25.5 616.7) scale(0.75)"/>
+<use href="#tree" transform="translate(790.5 612.6) scale(0.57)"/>
+<use href="#tree" transform="translate(887.2 643.1) scale(0.56)"/>
+<use href="#pine" transform="translate(822.3 599.1) scale(1.03)"/>
+<use href="#tree" transform="translate(867.3 604.3) scale(0.89)"/>
+<use href="#pine" transform="translate(900.9 600.9) scale(0.59)"/>
+<use href="#tree" transform="translate(900.5 579.3) scale(0.74)"/>
+<use href="#tree" transform="translate(793.5 584.2) scale(0.51)"/>
+<use href="#tree" transform="translate(856.2 633.3) scale(0.96)"/>
+<use href="#tree" transform="translate(886.6 628.9) scale(0.49)"/>
+<use href="#tree" transform="translate(886.6 636.6) scale(0.76)"/>
+<use href="#tree" transform="translate(861.1 590.7) scale(0.82)"/>
+<use href="#tree" transform="translate(884.8 612.5) scale(0.87)"/>
+<use href="#pine" transform="translate(892.3 625.7) scale(0.68)"/>
+<use href="#tree" transform="translate(789.6 637.3) scale(0.62)"/>
+<use href="#pine" transform="translate(887.2 591.5) scale(0.68)"/>
+<use href="#pine" transform="translate(805.0 626.8) scale(0.95)"/>
+<use href="#tree" transform="translate(865.7 642.3) scale(0.86)"/>
+<use href="#pine" transform="translate(806.3 575.3) scale(0.71)"/>
+<use href="#pine" transform="translate(845.1 590.4) scale(0.56)"/>
+<use href="#tree" transform="translate(892.1 601.2) scale(0.57)"/>
+<use href="#pine" transform="translate(821.2 630.1) scale(0.58)"/>
+<use href="#pine" transform="translate(897.9 638.9) scale(0.72)"/>
+<use href="#pine" transform="translate(872.8 631.9) scale(0.73)"/>
+<use href="#tree" transform="translate(849.3 610.7) scale(0.46)"/>
+<use href="#pine" transform="translate(787.4 610.9) scale(0.65)"/>
+<use href="#pine" transform="translate(881.3 600.3) scale(0.54)"/>
+<use href="#pine" transform="translate(870.7 628.8) scale(0.49)"/>
+<use href="#tree" transform="translate(822.9 608.8) scale(0.62)"/>
+<use href="#pine" transform="translate(806.5 595.5) scale(0.80)"/>
+<use href="#pine" transform="translate(890.8 585.0) scale(0.91)"/>
+<use href="#pine" transform="translate(831.5 584.2) scale(0.85)"/>
+<use href="#pine" transform="translate(800.1 632.7) scale(0.69)"/>
+<use href="#pine" transform="translate(797.7 601.9) scale(0.98)"/>
+<use href="#tree" transform="translate(859.6 587.2) scale(0.65)"/>
+<use href="#pine" transform="translate(868.8 636.1) scale(0.67)"/>
+<use href="#tree" transform="translate(273.8 278.9) scale(0.56)"/>
+<use href="#tree" transform="translate(293.2 270.5) scale(0.53)"/>
+<use href="#pine" transform="translate(252.3 279.9) scale(0.67)"/>
+<use href="#tree" transform="translate(259.3 281.7) scale(0.82)"/>
+<use href="#pine" transform="translate(237.5 266.4) scale(0.69)"/>
+<use href="#tree" transform="translate(235.6 281.9) scale(0.73)"/>
+<use href="#tree" transform="translate(289.6 282.1) scale(0.73)"/>
+<use href="#tree" transform="translate(250.1 276.4) scale(0.73)"/>
+<use href="#tree" transform="translate(627.2 284.9) scale(0.92)"/>
+<use href="#tree" transform="translate(640.8 282.7) scale(0.69)"/>
+<use href="#pine" transform="translate(646.3 283.6) scale(0.53)"/>
+<use href="#pine" transform="translate(617.4 281.5) scale(0.61)"/>
+<use href="#pine" transform="translate(612.8 289.9) scale(0.50)"/>
+<use href="#pine" transform="translate(628.0 280.7) scale(0.82)"/>
+<use href="#tree" transform="translate(628.0 276.6) scale(0.53)"/>
+<use href="#tree" transform="translate(425 224) scale(.7)"/>
+<use href="#tree" transform="translate(425 248) scale(.7)"/>
+<use href="#tree" transform="translate(425 270) scale(.7)"/>
+<use href="#tree" transform="translate(425 289) scale(.7)"/>
+<use href="#tree" transform="translate(425 413) scale(.7)"/>
+<use href="#tree" transform="translate(425 431) scale(.7)"/>
+<use href="#tree" transform="translate(425 498) scale(.7)"/>
+<use href="#tree" transform="translate(425 517) scale(.7)"/>
+<use href="#tree" transform="translate(425 540) scale(.7)"/>
+<use href="#tree" transform="translate(425 562) scale(.7)"/>
+<use href="#tree" transform="translate(425 584) scale(.7)"/>
+<use href="#tree" transform="translate(475 224) scale(.7)"/>
+<use href="#tree" transform="translate(475 248) scale(.7)"/>
+<use href="#tree" transform="translate(475 270) scale(.7)"/>
+<use href="#tree" transform="translate(475 289) scale(.7)"/>
+<use href="#tree" transform="translate(475 413) scale(.7)"/>
+<use href="#tree" transform="translate(475 431) scale(.7)"/>
+<use href="#tree" transform="translate(475 498) scale(.7)"/>
+<use href="#tree" transform="translate(475 517) scale(.7)"/>
+<use href="#tree" transform="translate(475 540) scale(.7)"/>
+<use href="#tree" transform="translate(475 562) scale(.7)"/>
+<use href="#tree" transform="translate(475 584) scale(.7)"/>
+<g transform="translate(450 624)" stroke="#6d7365" fill="#d6c3a5"><path d="M-28 0v-19h7v19m42 0v-19h7V0M-21-12Q0-36 21-12v5Q0-26-21-7Z"/><path d="M-32 1h14m36 0h14" stroke-width="3"/></g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#496653" font-size="13" font-weight="650"><text x="450" y="650">정문</text><text x="450" y="499">루멘 광장</text><text x="757" y="564">운동장</text></g>
+<g transform="translate(846 53)" text-anchor="middle"><circle r="23" fill="#f6f7e9" stroke="#a1b49a"/><path d="M0-14l-5 17L0 0l5 3Z" fill="#28584a"/><text y="16" font-family="serif" font-size="10" font-weight="bold" fill="#28584a">N</text></g>
+<g id="place-mathesis" transform="translate(299.3 65.0)"><title>마테시스 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#728e89" stroke="#506d69"/><path d="M20-16l3-12 8 6Z" fill="#506d69"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-14-20q1-22 17-22t16 22Z" fill="#81a39c" stroke="#4c746d"/><path d="M-9-21q3-15 12-20q7 7 9 20m-9-20v19" stroke="#b9c9af" fill="none"/><path d="M-15-20h35" stroke="#546e63" stroke-width="2.4"/><path d="M-14-11l13-8 14 8Z" fill="#e8d9bd" stroke="#95836b"/><path d="M-10-10V2m8-12V2m9-12V2" stroke="#efdfc4" stroke-width="3.2"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">16</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">마테시스 홀</text></g>
+<g id="place-library" transform="translate(605.4 65.0)"><title>히파티아 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#728e89" stroke="#506d69"/><path d="M20-16l3-12 8 6Z" fill="#506d69"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-14-11l13-8 14 8Z" fill="#e8d9bd" stroke="#95836b"/><path d="M-10-10V2m8-12V2m9-12V2" stroke="#efdfc4" stroke-width="3.2"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">18</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">히파티아 홀</text></g>
+<g id="place-student" transform="translate(450.0 67.1)"><title>아고라 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#728e89" stroke="#506d69"/><path d="M20-16l3-12 8 6Z" fill="#506d69"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-14-11l13-8 14 8Z" fill="#e8d9bd" stroke="#95836b"/><path d="M-10-10V2m8-12V2m9-12V2" stroke="#efdfc4" stroke-width="3.2"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">17</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">아고라 홀</text></g>
+<g id="place-residence" transform="translate(154.8 67.1)"><title>린든 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#ac7258" stroke="#79523f"/><path d="M20-16l3-12 8 6Z" fill="#79523f"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">19</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">린든 홀</text></g>
+<g id="place-wellbeing" transform="translate(743.6 68.2)"><title>헤이븐 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#728e89" stroke="#506d69"/><path d="M20-16l3-12 8 6Z" fill="#506d69"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">20</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">헤이븐 홀</text></g>
+<g id="place-research" transform="translate(335.4 160.2)"><title>튜링 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#ac7258" stroke="#79523f"/><path d="M20-16l3-12 8 6Z" fill="#79523f"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">06</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">튜링 홀</text></g>
+<g id="place-study" transform="translate(245.9 160.2)"><title>연구 서재</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#ac7258" stroke="#79523f"/><path d="M20-16l3-12 8 6Z" fill="#79523f"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">07</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">연구 서재</text></g>
+<g id="place-garden" transform="translate(450.0 163.4)"><title>학문의 정원</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><ellipse rx="26" ry="9" fill="#c3b38e"/><ellipse cy="-2" rx="21" ry="7" fill="#a3c0a6"/><path d="M0-3v-16" stroke="#8b6d32" stroke-width="3"/><g stroke="#ac852c" stroke-width="2" fill="none"><ellipse cy="-17" rx="15" ry="6" transform="rotate(25 0 -17)"/><ellipse cy="-17" rx="7" ry="12" transform="rotate(23 0 -17)"/></g>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">08</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">학문의 정원</text></g>
+<g id="place-botanica" transform="translate(607.0 163.4)"><title>보타니카 온실</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#728e89" stroke="#506d69"/><path d="M20-16l3-12 8 6Z" fill="#506d69"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-14-20q1-22 17-22t16 22Z" fill="#81a39c" stroke="#4c746d"/><path d="M-9-21q3-15 12-20q7 7 9 20m-9-20v19" stroke="#b9c9af" fill="none"/><path d="M-15-20h35" stroke="#546e63" stroke-width="2.4"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">09</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">온실</text></g>
+<g id="place-commons" transform="translate(718.5 177.4)"><title>시더 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#728e89" stroke="#506d69"/><path d="M20-16l3-12 8 6Z" fill="#506d69"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">10</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">시더 홀</text></g>
+<g id="place-engineering" transform="translate(583.5 269.4)"><title>브루넬 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#728e89" stroke="#506d69"/><path d="M20-16l3-12 8 6Z" fill="#506d69"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">14</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">브루넬 홀</text></g>
+<g id="place-museum" transform="translate(316.5 271.5)"><title>에셔 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#728e89" stroke="#506d69"/><path d="M20-16l3-12 8 6Z" fill="#506d69"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-14-20q1-22 17-22t16 22Z" fill="#81a39c" stroke="#4c746d"/><path d="M-9-21q3-15 12-20q7 7 9 20m-9-20v19" stroke="#b9c9af" fill="none"/><path d="M-15-20h35" stroke="#546e63" stroke-width="2.4"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">13</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">에셔 홀</text></g>
+<g id="place-main" transform="translate(450.0 365.7)"><title>파운더스 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#728e89" stroke="#506d69"/><path d="M20-16l3-12 8 6Z" fill="#506d69"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-4 0v-40h12V0" fill="#d7c3a4" stroke="#907b5e"/><path d="M-7-39l9-19 9 19Z" fill="#5b827c" stroke="#44615a"/><circle cx="2" cy="-32" r="4.4" fill="#faf0d6" stroke="#7b7769"/><path d="M2-35v3l2 1" fill="none" stroke="#526458"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">01</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">파운더스 홀 시계탑</text></g>
+<g id="place-music" transform="translate(622.7 370.0)"><title>아리아 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#ac7258" stroke="#79523f"/><path d="M20-16l3-12 8 6Z" fill="#79523f"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-14-11l13-8 14 8Z" fill="#e8d9bd" stroke="#95836b"/><path d="M-10-10V2m8-12V2m9-12V2" stroke="#efdfc4" stroke-width="3.2"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">12</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">아리아 홀</text></g>
+<g id="place-science" transform="translate(277.3 372.1)"><title>케플러 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#728e89" stroke="#506d69"/><path d="M20-16l3-12 8 6Z" fill="#506d69"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-14-20q1-22 17-22t16 22Z" fill="#81a39c" stroke="#4c746d"/><path d="M-9-21q3-15 12-20q7 7 9 20m-9-20v19" stroke="#b9c9af" fill="none"/><path d="M-15-20h35" stroke="#546e63" stroke-width="2.4"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">11</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">케플러 홀</text></g>
+<g id="place-explore" transform="translate(315.0 434.2)"><title>오일러 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#728e89" stroke="#506d69"/><path d="M20-16l3-12 8 6Z" fill="#506d69"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-14-11l13-8 14 8Z" fill="#e8d9bd" stroke="#95836b"/><path d="M-10-10V2m8-12V2m9-12V2" stroke="#efdfc4" stroke-width="3.2"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">02</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">오일러 홀</text></g>
+<g id="place-design" transform="translate(588.2 434.2)"><title>뇌터 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#728e89" stroke="#506d69"/><path d="M20-16l3-12 8 6Z" fill="#506d69"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">03</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">뇌터 홀</text></g>
+<g id="place-intl" transform="translate(112.4 498.4)"><title>메리디언 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#ac7258" stroke="#79523f"/><path d="M20-16l3-12 8 6Z" fill="#79523f"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">15</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">메리디언 홀</text></g>
+<g id="place-learn" transform="translate(588.2 541.2)"><title>가우스 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#728e89" stroke="#506d69"/><path d="M20-16l3-12 8 6Z" fill="#506d69"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">04</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">가우스 홀</text></g>
+<g id="place-reflect" transform="translate(311.8 541.2)"><title>파스칼 홀</title><ellipse cx="4" cy="3" rx="32" ry="7" fill="#799475" opacity=".23"/><path d="M-29-17H20V2h-49Z" fill="#e6d4b4" stroke="#9b896e"/><path d="M20-17l9-5v19l-9 5Z" fill="#baa98e" stroke="#8c7b65"/><path d="M-31-16l10-12h44l-3 12Z" fill="#ac7258" stroke="#79523f"/><path d="M20-16l3-12 8 6Z" fill="#79523f"/><path d="M-24 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-16 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-8 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M1 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M9 -12v5m0 2v4" stroke="#6f8279" stroke-width="3.3"/><path d="M-4 0v-40h12V0" fill="#d7c3a4" stroke="#907b5e"/><path d="M-7-39l9-19 9 19Z" fill="#5b827c" stroke="#44615a"/><circle cx="2" cy="-32" r="4.4" fill="#faf0d6" stroke="#7b7769"/><path d="M2-35v3l2 1" fill="none" stroke="#526458"/>
+<g transform="translate(-23 -18)"><circle r="10" fill="#24493e" stroke="#fff7df" stroke-width="1.5"/><text y="3.8" text-anchor="middle" fill="white" font-size="10.5" font-family="system-ui,sans-serif" font-weight="750">05</text></g>
+<text text-anchor="middle" y="21" font-family="system-ui,sans-serif" font-size="13.5" font-weight="720" fill="#203c34" stroke="#f0f2dd" stroke-width="4" paint-order="stroke">파스칼 홀</text></g>
+</svg>
